@@ -1,5 +1,359 @@
 {
- "boards": {},
- "cursor": 0,
- "updated": "2026-12-09"
+ "boards": {
+  "ashby:accomplish": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "firstSeen": "2026-12-13",
+   "id": "accomplish",
+   "jobs": null,
+   "link": "https://jobs.ashbyhq.com/accomplish",
+   "query": "site:jobs.ashbyhq.com \"structures engineer\"",
+   "sample": [
+    "Accomplish - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:arch": {
+   "ats": "ashby",
+   "company": null,
+   "firstSeen": "2026-12-13",
+   "id": "Arch",
+   "inField": [
+    "Software Engineer"
+   ],
+   "jobs": 6,
+   "link": "https://jobs.ashbyhq.com/Arch?embed=js",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"thermal engineer\"",
+   "sample": [
+    "Arch Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:chief": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-13",
+   "id": "chief",
+   "inField": [
+    "Senior Data Engineer",
+    "Senior Backend Engineer"
+   ],
+   "jobs": 5,
+   "link": "https://jobs.ashbyhq.com/chief",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"thermal engineer\"",
+   "sample": [
+    "Chief - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:complement": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "firstSeen": "2026-12-13",
+   "id": "complement",
+   "jobs": null,
+   "link": "https://jobs.ashbyhq.com/complement",
+   "query": "site:jobs.ashbyhq.com \"thermal engineer\"",
+   "sample": [
+    "Complement - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:fellow": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-13",
+   "id": "fellow",
+   "inField": [],
+   "jobs": 0,
+   "link": "https://jobs.ashbyhq.com/fellow",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"structures engineer\"",
+   "sample": [
+    "Fellow - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:figure": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-13",
+   "id": "figure",
+   "inField": [],
+   "jobs": 0,
+   "link": "https://jobs.ashbyhq.com/figure",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"structures engineer\"",
+   "sample": [
+    "Figure - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:gas-city": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-13",
+   "id": "gas-city",
+   "inField": [],
+   "jobs": 0,
+   "link": "https://jobs.ashbyhq.com/gas-city",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"propulsion engineer\"",
+   "sample": [
+    "Gas City - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:going": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-13",
+   "id": "going",
+   "inField": [
+    "VP of Engineering"
+   ],
+   "jobs": 2,
+   "lastSeen": "2026-12-13",
+   "link": "https://jobs.ashbyhq.com/going",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"propulsion engineer\"",
+   "sample": [
+    "Going - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:hex": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-13",
+   "id": "hex",
+   "inField": [
+    "Engineering Director, Agent & Analytics",
+    "Sales Engineer, Enterprise",
+    "AI Research Engineer",
+    "Customer Engineer",
+    "Cloud Security Engineer",
+    "Software Engineer, AI Agent"
+   ],
+   "jobs": 45,
+   "link": "https://jobs.ashbyhq.com/hex/42ef0c8c-6ba4-4510-9e65-dc624f78044d",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"thermal engineer\"",
+   "sample": [
+    "Customer Engineering Lead, Enterprise @ Hex - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:icon": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-13",
+   "id": "icon",
+   "inField": [
+    "Founding Engineer"
+   ],
+   "jobs": 6,
+   "link": "https://jobs.ashbyhq.com/icon",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"propulsion engineer\"",
+   "sample": [
+    "Icon - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:meadowport": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-13",
+   "id": "meadowport",
+   "inField": [],
+   "jobs": 4,
+   "link": "https://jobs.ashbyhq.com/meadowport",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"structures engineer\"",
+   "sample": [
+    "Meadowport - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:primer": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-13",
+   "id": "primer",
+   "inField": [
+    "Engineering Talent Pool"
+   ],
+   "jobs": 13,
+   "link": "https://jobs.ashbyhq.com/primer/a09403d8-d6f5-4c14-a1ca-df34b62d1e66",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"thermal engineer\"",
+   "sample": [
+    "Engineering Talent Pool @ Primer - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:spherical": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-13",
+   "id": "spherical",
+   "inField": [],
+   "jobs": 0,
+   "link": "https://jobs.ashbyhq.com/spherical",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"structures engineer\"",
+   "sample": [
+    "Spherical - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:spiral": {
+   "ats": "ashby",
+   "company": null,
+   "firstSeen": "2026-12-13",
+   "id": "spiral",
+   "inField": [
+    "Software Engineer - Systems",
+    "Software Engineer - Systems",
+    "Developer Relations Engineer",
+    "Software Engineer - Systems"
+   ],
+   "jobs": 4,
+   "link": "https://jobs.ashbyhq.com/spiral?from_theconsensus=1",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"structures engineer\"",
+   "sample": [
+    "Spiral Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:vectoral": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-13",
+   "id": "vectoral",
+   "inField": [],
+   "jobs": 4,
+   "link": "https://jobs.ashbyhq.com/vectoral",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"structures engineer\"",
+   "sample": [
+    "Vectoral - Jobs"
+   ],
+   "status": "new"
+  },
+  "lever:ttxinc": {
+   "ats": "lever",
+   "company": "Lever",
+   "firstSeen": "2026-12-13",
+   "id": "ttxinc",
+   "inField": [
+    "Electrical Engineer",
+    "Environmental Project Engineer",
+    "Mechanical Designer",
+    "Mechanical Engineer",
+    "Project Engineer",
+    "Sales Engineer"
+   ],
+   "jobs": 23,
+   "link": "https://jobs.lever.co/ttxinc/bb42fe4d-26a7-421c-9acf-d4d164be0f3a",
+   "org": null,
+   "query": "site:jobs.lever.co \"thermal engineer\"",
+   "sample": [
+    "Therma-Tron-X, Inc. - Mechanical Engineer - Lever"
+   ],
+   "status": "new"
+  },
+  "rippling:argyle": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-13",
+   "id": "argyle",
+   "link": "https://ats.rippling.com/argyle/jobs",
+   "query": "site:ats.rippling.com \"thermal engineer\"",
+   "sample": [
+    "Open Positions | Argyle - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:configure": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-13",
+   "id": "configure",
+   "link": "https://ats.rippling.com/configure/jobs",
+   "query": "site:ats.rippling.com \"propulsion engineer\"",
+   "sample": [
+    "Configure - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:orbitfab": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-13",
+   "id": "orbitfab",
+   "link": "https://ats.rippling.com/orbitfab/jobs",
+   "query": "site:ats.rippling.com \"propulsion engineer\"",
+   "sample": [
+    "| Orbit Fab - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:pdwcareers": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-13",
+   "id": "pdwcareers",
+   "link": "https://ats.rippling.com/pdwcareers/jobs/d527a3f2-5579-40a1-8d1c-1dd30a641b43",
+   "query": "site:ats.rippling.com \"propulsion engineer\"",
+   "sample": [
+    "Engineering Talent Community - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:reup-education": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-13",
+   "id": "reup-education",
+   "link": "https://ats.rippling.com/reup-education/jobs",
+   "query": "site:ats.rippling.com \"propulsion engineer\"",
+   "sample": [
+    "Current openings | ReUp Education - Rippling"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:dstaff": {
+   "ats": "smartrecruiters",
+   "company": "Direct Staffing Inc",
+   "firstSeen": "2026-12-13",
+   "id": "dstaff",
+   "link": "https://jobs.smartrecruiters.com/dstaff/81709294-thermal-engineering-lead?oga=true",
+   "query": "site:jobs.smartrecruiters.com \"thermal engineer\"",
+   "sample": [
+    "Easy apply - THERMAL ENGINEERING LEAD - Direct Staffing Inc"
+   ],
+   "status": "new"
+  },
+  "workday:slihrms": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-13",
+   "id": "slihrms",
+   "link": "https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/Structural-Engineering-Analyst_R-158656",
+   "query": "site:jobs.ashbyhq.com \"structures engineer\"",
+   "sample": [
+    "Apply on company site - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  }
+ },
+ "cursor": 15,
+ "updated": "2026-12-13"
 }
