@@ -31,6 +31,28 @@
    ],
    "status": "new"
   },
+  "ashby:beyondreachlabs": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-16",
+   "id": "beyondreachlabs",
+   "inField": [
+    "Mechanical Engineer ",
+    "Development Test Engineer",
+    "Senior Development Test Engineer",
+    "Senior Mechanical Engineer",
+    "Manufacturing Engineer",
+    "Build Engineer"
+   ],
+   "jobs": 11,
+   "link": "https://jobs.ashbyhq.com/beyondreachlabs/8cd793a4-0bf7-43c5-8ce8-f0928422746a",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"test engineer\"",
+   "sample": [
+    "Development Test Engineer @ Beyond Reach Labs - Jobs"
+   ],
+   "status": "new"
+  },
   "ashby:chief": {
    "ats": "ashby",
    "company": "Jobs",
@@ -63,6 +85,49 @@
    ],
    "status": "new"
   },
+  "ashby:criticalloop": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-16",
+   "id": "criticalloop",
+   "inField": [
+    "Test Engineer",
+    "Operations Engineer",
+    "Quality Engineer (Build Operations) ",
+    "Mechanical Engineer ",
+    "Manufacturing Engineer"
+   ],
+   "jobs": 14,
+   "link": "https://jobs.ashbyhq.com/criticalloop/351efc27-49af-4876-9cc7-6364d79081ca",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"test engineer\"",
+   "sample": [
+    "Test Engineer @ Critical Loop - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:etched": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-16",
+   "id": "Etched",
+   "inField": [
+    "Design Verification Engineer - Internal IP",
+    "Infrastructure Software Engineer",
+    "Physical Design Engineer",
+    "PCB Layout Engineer",
+    "Electrical Engineer, Hardware Systems",
+    "Hardware Validation Engineer"
+   ],
+   "jobs": 126,
+   "link": "https://jobs.ashbyhq.com/Etched/9898ef2a-f71f-415e-9033-dab0994290ec",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"test engineer\"",
+   "sample": [
+    "Manufacturing Test Engineer @ Etched - Jobs"
+   ],
+   "status": "new"
+  },
   "ashby:fellow": {
    "ats": "ashby",
    "company": "Jobs",
@@ -90,6 +155,28 @@
    "query": "site:jobs.ashbyhq.com \"structures engineer\"",
    "sample": [
     "Figure - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:formenergy": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-16",
+   "id": "formenergy",
+   "inField": [
+    "Staff Mechanical Engineer, Dimensional Management",
+    "Senior Electrochemical Test Engineer",
+    "Senior Manufacturing Engineer",
+    "Manufacturing Engineer",
+    "Supplier Quality Engineer",
+    "Senior Staff Project Engineer"
+   ],
+   "jobs": 177,
+   "link": "https://jobs.ashbyhq.com/formenergy/87da48da-0b8a-463d-bc1e-c5495d25dee8?embed=true",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"test engineer\"",
+   "sample": [
+    "Senior Manufacturing Test Engineer @ Form Energy, Inc - Jobs"
    ],
    "status": "new"
   },
@@ -165,6 +252,27 @@
    ],
    "status": "new"
   },
+  "ashby:lancedb": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-16",
+   "id": "lancedb",
+   "inField": [
+    "Senior Support Engineer",
+    "Senior Product Security Engineer",
+    "AI Research Engineer",
+    "Senior System Test Engineer",
+    "Senior Software Engineer"
+   ],
+   "jobs": 10,
+   "link": "https://jobs.ashbyhq.com/lancedb/0ecdfb7f-a6cb-4ee2-b4c0-a3163539a265",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"test engineer\"",
+   "sample": [
+    "Senior System Test Engineer @ LanceDB - Jobs"
+   ],
+   "status": "new"
+  },
   "ashby:meadowport": {
    "ats": "ashby",
    "company": "Jobs",
@@ -177,6 +285,28 @@
    "query": "site:jobs.ashbyhq.com \"structures engineer\"",
    "sample": [
     "Meadowport - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:optivolt-labs": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-16",
+   "id": "optivolt-labs",
+   "inField": [
+    "Field Deployment Engineer",
+    "Senior Embedded Firmware Engineer",
+    "Lead Software Engineer",
+    "Senior Power Electronics Engineer",
+    "Manufacturing Engineer",
+    "Product Design Engineer"
+   ],
+   "jobs": 16,
+   "link": "https://jobs.ashbyhq.com/optivolt-labs/8736568e-accd-4efd-9f55-429e56759682",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"test engineer\"",
+   "sample": [
+    "Hardware Test Engineer @ Optivolt - Jobs"
    ],
    "status": "new"
   },
@@ -232,6 +362,28 @@
    ],
    "status": "new"
   },
+  "ashby:stealthrocketrystartup": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-16",
+   "id": "StealthRocketryStartup",
+   "inField": [
+    "Flight Structures Test Engineer (m/f/d)",
+    "Senior Propulsion Engineer (m/f/d)",
+    "Propulsion Engineer (m/f/d) ",
+    "Chemical Engineer (Solid Propellants) (m/f/d)",
+    "Propulsion Test Engineer (m/f/d)",
+    "CAD Engineer (Launch Vehicle) (m/f/d)"
+   ],
+   "jobs": 39,
+   "link": "https://jobs.ashbyhq.com/StealthRocketryStartup/80745dfc-667e-41bd-90f2-deebc224b9db",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"test engineer\"",
+   "sample": [
+    "Propulsion Test Engineer (m/f/d) @ Stealth Rocketry Startup - Jobs"
+   ],
+   "status": "new"
+  },
   "ashby:vectoral": {
    "ats": "ashby",
    "company": "Jobs",
@@ -244,6 +396,351 @@
    "query": "site:jobs.ashbyhq.com \"structures engineer\"",
    "sample": [
     "Vectoral - Jobs"
+   ],
+   "status": "new"
+  },
+  "greenhouse:aircapture": {
+   "ats": "greenhouse",
+   "company": "Aircapture",
+   "firstSeen": "2026-12-16",
+   "id": "aircapture",
+   "inField": [
+    "Mechanical Engineer",
+    "Senior Data Engineer",
+    "Senior Process Engineer",
+    "Test Engineer"
+   ],
+   "jobs": 5,
+   "link": "https://job-boards.greenhouse.io/aircapture/jobs/4696055006",
+   "org": "Aircapture",
+   "query": "site:job-boards.greenhouse.io \"test engineer\"",
+   "sample": [
+    "Job Application for Test Engineer at Aircapture - Greenhouse"
+   ],
+   "status": "new"
+  },
+  "greenhouse:altentechnologyusa": {
+   "ats": "greenhouse",
+   "company": "ALTEN Technology USA",
+   "firstSeen": "2026-12-16",
+   "id": "altentechnologyusa",
+   "inField": [
+    " 2D Layout Engineer",
+    "2D Layout Engineer",
+    "3D Plant Layout Engineer \u2013 Revit/BIM Specialist",
+    "ADAS-  Software Engineer",
+    "ADAS Warranty Acceleration Engineer",
+    "Aerospace Integration Engineer"
+   ],
+   "jobs": 262,
+   "link": "https://job-boards.greenhouse.io/altentechnologyusa/jobs/5208512007",
+   "org": "ALTEN Technology USA",
+   "query": "site:job-boards.greenhouse.io \"aerospace engineer\"",
+   "sample": [
+    "Jr Aerospace Manufacturing Engineer - Greenhouse"
+   ],
+   "status": "new"
+  },
+  "greenhouse:arborenergy": {
+   "ats": "greenhouse",
+   "company": "Arbor Energy",
+   "firstSeen": "2026-12-16",
+   "id": "arborenergy",
+   "inField": [
+    "Contract Test Engineer (High-Pressure Gas Systems)",
+    "Gasification Development Engineer ",
+    "Lead Combustion Engineer ",
+    "Mechanical Design Engineer, Turbomachinery",
+    "Responsible Engineer, Advanced Heat Exchangers ",
+    "Sr. Additive Development Engineer"
+   ],
+   "jobs": 26,
+   "link": "https://job-boards.greenhouse.io/arborenergy/jobs/4139116009",
+   "org": "Arbor Energy",
+   "query": "site:job-boards.greenhouse.io \"test engineer\"",
+   "sample": [
+    "Test Engineer (High-Pressure Gas Systems) - Greenhouse"
+   ],
+   "status": "new"
+  },
+  "greenhouse:arcboatcompany": {
+   "ats": "greenhouse",
+   "company": "Arc Boat Company",
+   "firstSeen": "2026-12-16",
+   "id": "arcboatcompany",
+   "inField": [
+    "Build Engineer, Commercial",
+    "Cloud Developer Security Operations Engineer",
+    "Electrical Engineer, Commercial",
+    "Electromechanical Technician",
+    "Manufacturing Engineering Intern",
+    "Mechanical Engineering Intern - Powertrain"
+   ],
+   "jobs": 45,
+   "link": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5402313008",
+   "org": "Arc Boat Company",
+   "query": "site:job-boards.greenhouse.io \"test engineer\"",
+   "sample": [
+    "Job Application for Test Engineer at Arc Boat Company - Greenhouse"
+   ],
+   "status": "new"
+  },
+  "greenhouse:icarus": {
+   "ats": "greenhouse",
+   "company": "Icarus",
+   "firstSeen": "2026-12-16",
+   "id": "icarus",
+   "inField": [
+    "Buyer/Planner, Mechanical & Composites",
+    "Electrical Engineer",
+    "Embedded Software Engineer",
+    "Engineer (Formula SAE Track)",
+    "Flight Operations Crew Chief",
+    "Flight Operations Generalist"
+   ],
+   "jobs": 31,
+   "link": "https://job-boards.greenhouse.io/icarus/jobs/5283386008",
+   "org": "Icarus",
+   "query": "site:job-boards.greenhouse.io \"test engineer\"",
+   "sample": [
+    "Job Application for Test Engineer at Icarus - Greenhouse"
+   ],
+   "status": "new"
+  },
+  "greenhouse:ironmountainsolutions": {
+   "ats": "greenhouse",
+   "company": "IronMountain Solutions",
+   "firstSeen": "2026-12-16",
+   "id": "ironmountainsolutions",
+   "inField": [
+    "Electrical Engineer",
+    "Lead DevSecOps Engineer and Application Administrator",
+    "Mechanical Engineer",
+    "Mid-Level Aerospace Engineer",
+    "Senior Mission Systems Engineer",
+    "Senior Software Test Lead"
+   ],
+   "jobs": 30,
+   "lastSeen": "2026-12-16",
+   "link": "https://job-boards.greenhouse.io/ironmountainsolutions/jobs/5307168007",
+   "org": "IronMountain Solutions",
+   "query": "site:job-boards.greenhouse.io \"aerospace engineer\"",
+   "sample": [
+    "Mid-Level Aerospace Engineer - Greenhouse",
+    "Jobs at IronMountain Solutions - Greenhouse"
+   ],
+   "status": "new"
+  },
+  "greenhouse:isaraerospace": {
+   "ats": "greenhouse",
+   "company": "Isar Aerospace SE",
+   "firstSeen": "2026-12-16",
+   "id": "isaraerospace",
+   "inField": [
+    "12 months internship - Propulsion Test Engineer (m/f/d)",
+    "Controls & Automation Engineer (m/f/d)",
+    "Director Launch Operations Canada (m/f/d)",
+    "Electrical Engineer (m/f/d)",
+    "Electronics Technician \u2013 Quality and Testing (m/f/d)",
+    "Fluid Systems Engineer (f/m/d)"
+   ],
+   "jobs": 152,
+   "link": "https://boards.greenhouse.io/isaraerospace/jobs/5060140101",
+   "org": "Isar Aerospace SE",
+   "query": "site:boards.greenhouse.io \"aerospace engineer\"",
+   "sample": [
+    "(Senior) Systems Engineer, Spectrum Engineering (m/f/d)"
+   ],
+   "status": "new"
+  },
+  "greenhouse:oura": {
+   "ats": "greenhouse",
+   "company": "\u014cURA",
+   "firstSeen": "2026-12-16",
+   "id": "oura",
+   "inField": [
+    "AI Security Engineer, Detection and Response",
+    "Director, Engineering Program Management",
+    "Director, Mechanical Sourcing",
+    "Full Stack Software Engineer",
+    "Hardware Reliability Engineer ",
+    "Principal Materials Engineer, PVD "
+   ],
+   "jobs": 101,
+   "link": "http://job-boards.greenhouse.io/oura/jobs/4371778009",
+   "org": "\u014cURA",
+   "query": "site:job-boards.greenhouse.io \"test engineer\"",
+   "sample": [
+    "Job Application for Hardware Signal Quality Test Engineer at \u014cURA"
+   ],
+   "status": "new"
+  },
+  "greenhouse:shift5": {
+   "ats": "greenhouse",
+   "company": "Shift5",
+   "firstSeen": "2026-12-16",
+   "id": "shift5",
+   "inField": [
+    "Solutions Engineer ",
+    "Systems Engineer"
+   ],
+   "jobs": 4,
+   "link": "http://job-boards.greenhouse.io/shift5/jobs/6205408004",
+   "org": "Shift5",
+   "query": "site:job-boards.greenhouse.io \"test engineer\"",
+   "sample": [
+    "Job Application for Test Engineer at Shift5 - Greenhouse"
+   ],
+   "status": "new"
+  },
+  "greenhouse:star-catcher": {
+   "ats": "greenhouse",
+   "company": "Star Catcher",
+   "firstSeen": "2026-12-16",
+   "id": "star-catcher",
+   "inField": [
+    "Director of Business Development, Commercial Space",
+    "Electrical Engineer",
+    "Electrical Engineer - Digital Hardware",
+    "Electrical Engineer - FPGA Firmware",
+    "Electrical Engineer - Power Electronics",
+    "Laser Engineer - High-Power Fiber Lasers"
+   ],
+   "jobs": 44,
+   "lastSeen": "2026-12-16",
+   "link": "https://job-boards.greenhouse.io/star-catcher/jobs/4457333009",
+   "org": "Star Catcher",
+   "query": "site:job-boards.greenhouse.io \"structures engineer\"",
+   "sample": [
+    "Senior Spacecraft Structures Engineer - Greenhouse",
+    "Job Application for Senior GNC Systems Engineer at Star Catcher"
+   ],
+   "status": "new"
+  },
+  "greenhouse:verkada": {
+   "ats": "greenhouse",
+   "company": "Verkada",
+   "firstSeen": "2026-12-16",
+   "id": "verkada",
+   "inField": [
+    "Backend Engineer - Connectivity",
+    "Backend Software Engineering Intern 2027",
+    "Backend Software Engineer - University Graduate 2027",
+    "Channel Solutions Engineer",
+    "Channel Solutions Engineer",
+    "Channel Solutions Engineer"
+   ],
+   "jobs": 350,
+   "link": "https://job-boards.greenhouse.io/verkada/jobs/5083834007",
+   "org": "Verkada",
+   "query": "site:job-boards.greenhouse.io \"test engineer\"",
+   "sample": [
+    "Job Application for Senior Test Engineer, Cameras at Verkada"
+   ],
+   "status": "new"
+  },
+  "lever:aviyatech": {
+   "ats": "lever",
+   "company": "Lever",
+   "firstSeen": "2026-12-16",
+   "id": "aviyatech",
+   "inField": [
+    "Computer Engineer-Talent Pool Longueuil",
+    "Electrical or Hardware Engineer-Talent Pool Longueuil",
+    "Electrical or Hardware Engineer-Talent Pool Mississauga",
+    "Ing\u00e9nieur principal ou ing\u00e9nieure principale en assurance qualit\u00e9 des logiciels/Senior Software Quality Assurance Engineer (ALQ)",
+    "Mechanical or Aerospace Engineer-Talent Pool Longueuil",
+    "Mechanical or Aerospace Engineer-Talent Pool Mississauga"
+   ],
+   "jobs": 7,
+   "lastSeen": "2026-12-16",
+   "link": "https://jobs.lever.co/aviyatech/ce7b3bf8-10e1-4309-b951-dba802c6575d",
+   "org": null,
+   "query": "site:jobs.lever.co \"aerospace engineer\"",
+   "sample": [
+    "Mechanical or Aerospace Engineer-Talent Pool Longueuil - Lever",
+    "Mechanical or Aerospace Engineer-Talent Pool Mississauga - Lever",
+    "Aviya Aerospace Systems - Lever"
+   ],
+   "status": "new"
+  },
+  "lever:crgo": {
+   "ats": "lever",
+   "company": "Lever",
+   "firstSeen": "2026-12-16",
+   "id": "crgo",
+   "inField": [
+    "Aeronautical Test Engineer",
+    "Principal Aerospace Engineer",
+    "Senior Software Engineer"
+   ],
+   "jobs": 4,
+   "lastSeen": "2026-12-16",
+   "link": "https://jobs.lever.co/crgo/b675498b-f868-41cf-90f8-f4440756709e",
+   "org": null,
+   "query": "site:jobs.lever.co \"aerospace engineer\"",
+   "sample": [
+    "Principal Aerospace Engineer - Lever",
+    "Enigma Aerospace - Lever"
+   ],
+   "status": "new"
+  },
+  "lever:fleetzero": {
+   "ats": "lever",
+   "company": "Lever",
+   "firstSeen": "2026-12-16",
+   "id": "fleetzero",
+   "inField": [
+    "Lead Structural Engineer",
+    "Modern Naval Architect",
+    "Specialist Manufacturing Engineer"
+   ],
+   "jobs": 3,
+   "link": "https://jobs.lever.co/fleetzero/91118391-a454-4bec-a696-50b2128403ec?lever-origin=applied&lever-source=ClimateTechList&ref=climatetechlist.com&utm_source=climatetechlist.com&utm_medium=referral",
+   "org": null,
+   "query": "site:jobs.lever.co \"structures engineer\"",
+   "sample": [
+    "Fleetzero - Lead Structural Engineer - Lever"
+   ],
+   "status": "new"
+  },
+  "lever:hypersonica-prod": {
+   "ats": "lever",
+   "company": "Lever",
+   "firstSeen": "2026-12-16",
+   "id": "hypersonica-prod",
+   "inField": [
+    "Aerodynamicist",
+    "Aerodynamics Control Engineer - Simulation",
+    "Aerothermalist",
+    "AIT Engineer",
+    "AIT Engineer, Electrical",
+    "Autopilot and Guidance Design Engineer"
+   ],
+   "jobs": 81,
+   "link": "https://jobs.lever.co/hypersonica-prod/18ff6b45-fa4d-47ac-9b0e-d77c61d43238",
+   "org": null,
+   "query": "site:jobs.lever.co \"aerospace engineer\"",
+   "sample": [
+    "Hypersonica - Launch Operations Lead - Lever"
+   ],
+   "status": "new"
+  },
+  "lever:orbaerospace": {
+   "ats": "lever",
+   "company": "AeroMechanical/Composite Structures Engineer",
+   "firstSeen": "2026-12-16",
+   "id": "orbaerospace",
+   "inField": [
+    "AeroMechanical/Composite Structures Engineer",
+    "Principal Electrical Engineer"
+   ],
+   "jobs": 5,
+   "link": "https://jobs.lever.co/orbaerospace/eb2faa38-8a80-49a3-a924-b2c09f7b6d46",
+   "org": null,
+   "query": "site:jobs.lever.co \"structures engineer\"",
+   "sample": [
+    "Orb Aerospace - AeroMechanical/Composite Structures Engineer"
    ],
    "status": "new"
   },
@@ -269,6 +766,43 @@
    ],
    "status": "new"
   },
+  "lever:zoox": {
+   "ats": "lever",
+   "company": "Lever",
+   "firstSeen": "2026-12-16",
+   "id": "zoox",
+   "inField": [
+    "AI Engineering Intern, Operational Safety [Summer 2027]",
+    "Automation Engineer - Compute Software Performance",
+    "Body Structures Engineer",
+    "CAE Engineer - Safety occupant",
+    "Calibration, Localization and Mapping System Safety Engineer",
+    "Chassis Controls Engineer, Brakes & Steering"
+   ],
+   "jobs": 266,
+   "lastSeen": "2026-12-16",
+   "link": "https://jobs.lever.co/zoox/7980e9a3-99f3-4988-ae6d-355c9199d8fb",
+   "org": null,
+   "query": "site:jobs.lever.co \"structures engineer\"",
+   "sample": [
+    "Zoox - Body Structures Engineer - Lever",
+    "Zoox - Senior Body Structures Engineer - Lever",
+    "Zoox - Lever"
+   ],
+   "status": "new"
+  },
+  "rippling:albers-aersopace": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-16",
+   "id": "albers-aersopace",
+   "link": "https://ats.rippling.com/albers-aersopace/jobs/c1ba9138-2e61-423e-872f-566f7153b902",
+   "query": "site:ats.rippling.com \"structures engineer\"",
+   "sample": [
+    "Chief Engineer, Aerospace Structures and Hardware - Rippling"
+   ],
+   "status": "new"
+  },
   "rippling:argyle": {
    "ats": "rippling",
    "company": "Rippling",
@@ -278,6 +812,18 @@
    "query": "site:ats.rippling.com \"thermal engineer\"",
    "sample": [
     "Open Positions | Argyle - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:canada-rocket-company": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-16",
+   "id": "canada-rocket-company",
+   "link": "https://ats.rippling.com/canada-rocket-company/jobs/774fbd00-acc6-4919-8eba-40963f0ff2eb",
+   "query": "site:ats.rippling.com \"structures engineer\"",
+   "sample": [
+    "Mechanical Engineer/Designer (Structures) - Rippling"
    ],
    "status": "new"
   },
@@ -317,6 +863,18 @@
    ],
    "status": "new"
   },
+  "rippling:prime-data-centers": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-16",
+   "id": "prime-data-centers",
+   "link": "https://ats.rippling.com/prime-data-centers/jobs/c8a1b6c2-ad5b-4fb4-bc43-eb370a3ee90f",
+   "query": "site:ats.rippling.com \"structures engineer\"",
+   "sample": [
+    "Sr. Structural Engineer - Rippling"
+   ],
+   "status": "new"
+  },
   "rippling:reup-education": {
    "ats": "rippling",
    "company": "Rippling",
@@ -326,6 +884,75 @@
    "query": "site:ats.rippling.com \"propulsion engineer\"",
    "sample": [
     "Current openings | ReUp Education - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:revive-hq-inc": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-16",
+   "id": "revive-hq-inc",
+   "link": "https://ats.rippling.com/revive-hq-inc/jobs/56608af2-5b47-4943-acc0-f5a8b49b3343",
+   "query": "site:ats.rippling.com \"structures engineer\"",
+   "sample": [
+    "Structural Engineer - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:structurecraft": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-16",
+   "id": "structurecraft",
+   "lastSeen": "2026-12-16",
+   "link": "https://ats.rippling.com/structurecraft/jobs/7aa5c798-98d0-400c-8a09-47f7686ed6c6",
+   "query": "site:ats.rippling.com \"structures engineer\"",
+   "sample": [
+    "Structural Engineer - Rippling",
+    "Senior Structural Engineer - Rippling",
+    "Bridge Structural Engineer - Rippling",
+    "Careers | StructureCraft - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:waymaker-resource-group": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-16",
+   "id": "waymaker-resource-group",
+   "link": "https://ats.rippling.com/waymaker-resource-group/jobs/4753df0f-1e3b-4dbd-887a-0bc5e2ed6014",
+   "query": "site:ats.rippling.com \"structures engineer\"",
+   "sample": [
+    "Structural Engineer - Rippling"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:aecom2": {
+   "ats": "smartrecruiters",
+   "company": "Birmingham (2027 Start)",
+   "firstSeen": "2026-12-16",
+   "id": "AECOM2",
+   "lastSeen": "2026-12-16",
+   "link": "https://jobs.smartrecruiters.com/AECOM2/744000147488209-graduate-bridge-structures-engineer-birmingham-2027-start-",
+   "query": "site:jobs.smartrecruiters.com \"structures engineer\"",
+   "sample": [
+    "Graduate Bridge Structures Engineer \u2013 Birmingham (2027 Start)",
+    "AECOM Senior bridges & civil structures engineer | SmartRecruiters",
+    "AECOM Graduate Tunnelling and Underground Structures Engineer",
+    "AECOM Experienced Graduate Bridge Engineer | SmartRecruiters",
+    "AECOM Principal Engineer- Bridges | SmartRecruiters"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:alten": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters Job Search",
+   "firstSeen": "2026-12-16",
+   "id": "ALTEN",
+   "link": "https://jobs.smartrecruiters.com/ALTEN/744000162067549-aerospace-engineer-all-gender-",
+   "query": "site:jobs.smartrecruiters.com \"aerospace engineer\"",
+   "sample": [
+    "ALTEN Aerospace Engineer (all gender) - SmartRecruiters Job Search"
    ],
    "status": "new"
   },
@@ -341,19 +968,167 @@
    ],
    "status": "new"
   },
+  "smartrecruiters:flexiblehrsolutionsllc": {
+   "ats": "smartrecruiters",
+   "company": null,
+   "firstSeen": "2026-12-16",
+   "id": "FlexibleHRSolutionsLLC",
+   "link": "https://jobs.smartrecruiters.com/FlexibleHRSolutionsLLC/743999699453168-lead-mechanical-engineer-top-secret-clearance-",
+   "query": "site:jobs.smartrecruiters.com \"aerospace engineer\"",
+   "sample": [
+    "Lead, Mechanical Engineer (Top Secret Clearance)"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:ramboll3": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-16",
+   "id": "Ramboll3",
+   "lastSeen": "2026-12-16",
+   "link": "https://jobs.smartrecruiters.com/Ramboll3/744000164527799-infrastructure-structures-engineer",
+   "query": "site:jobs.smartrecruiters.com \"structures engineer\"",
+   "sample": [
+    "Ramboll Infrastructure & Structures Engineer | SmartRecruiters",
+    "Ramboll Structural Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:ryanairgroupholdings": {
+   "ats": "smartrecruiters",
+   "company": null,
+   "firstSeen": "2026-12-16",
+   "id": "RyanairGroupHoldings",
+   "link": "https://jobs.smartrecruiters.com/RyanairGroupHoldings/744000163187722-b1-licensed-structural-engineer",
+   "query": "site:jobs.smartrecruiters.com \"structures engineer\"",
+   "sample": [
+    "Ryanair Group Holdings B1 Licensed Structural Engineer"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:watermanaspenlimited": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-16",
+   "id": "WatermanAspenLimited",
+   "link": "https://jobs.smartrecruiters.com/WatermanAspenLimited/743999691549185-bridge-engineer",
+   "query": "site:jobs.smartrecruiters.com \"structures engineer\"",
+   "sample": [
+    "Waterman Aspen Limited Bridge Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
+  "workday:ag": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-16",
+   "id": "ag",
+   "link": "https://ag.wd3.myworkdayjobs.com/airbus/job/Wunstorf/Aerospace-Engineer-Military-Aviation--d-f-m-_JR10396164-1/apply",
+   "query": "site:myworkdayjobs.com \"aerospace engineer\"",
+   "sample": [
+    "Aerospace Engineer Military Aviation (d/f/m) - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
+  "workday:aligneddc": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-16",
+   "id": "aligneddc",
+   "link": "https://aligneddc.wd12.myworkdayjobs.com/en-US/aligneddc/job/DFW01_02/Structural-Engineer_JR100972/apply/applyManually?ref=employbl",
+   "query": "site:myworkdayjobs.com \"structures engineer\"",
+   "sample": [
+    "Structural Engineer - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
+  "workday:bah": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-16",
+   "id": "bah",
+   "link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Aerospace-Engineer_R0252116",
+   "query": "site:myworkdayjobs.com \"aerospace engineer\"",
+   "sample": [
+    "Aerospace Engineer - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
+  "workday:imeg": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-16",
+   "id": "imeg",
+   "link": "https://imeg.wd1.myworkdayjobs.com/en-US/Imeg_Careers/job/Senior-Structural-Engineer---Norfolk--VA_R-17074/apply/autofillWithResume",
+   "query": "site:myworkdayjobs.com \"structures engineer\"",
+   "sample": [
+    "Create Account - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
+  "workday:merceruniversity": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-16",
+   "id": "merceruniversity",
+   "link": "https://merceruniversity.wd1.myworkdayjobs.com/en-US/external/job/Staff-Mechanical--Aerospace-Engineer_27-FW-18",
+   "query": "site:myworkdayjobs.com \"aerospace engineer\"",
+   "sample": [
+    "Staff Mechanical/ Aerospace Engineer - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
+  "workday:nextracker": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-16",
+   "id": "nextracker",
+   "link": "https://nextracker.wd5.myworkdayjobs.com/en-US/nextpower_careers/job/fremont-south-bldg-california---usa/structural-engineer-ii_nx-5176/apply/applyManually",
+   "query": "site:myworkdayjobs.com \"structures engineer\"",
+   "sample": [
+    "Structural Engineer II - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
   "workday:slihrms": {
    "ats": "workday",
    "company": "Myworkdayjobs.com",
    "firstSeen": "2026-12-13",
    "id": "slihrms",
+   "lastSeen": "2026-12-16",
    "link": "https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/Structural-Engineering-Analyst_R-158656",
    "query": "site:jobs.ashbyhq.com \"structures engineer\"",
    "sample": [
-    "Apply on company site - Myworkdayjobs.com"
+    "Apply on company site - Myworkdayjobs.com",
+    "Structural Engineer - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
+  "workday:som": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-16",
+   "id": "som",
+   "link": "https://som.wd5.myworkdayjobs.com/en-US/External/job/Designer---Structural-Engineering_R-3667/apply/useMyLastApplication",
+   "query": "site:myworkdayjobs.com \"structures engineer\"",
+   "sample": [
+    "Designer - Structural Engineering - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
+  "workday:tsc": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-16",
+   "id": "tsc",
+   "link": "https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Aerospace-Engineer_JR2946",
+   "query": "site:myworkdayjobs.com \"aerospace engineer\"",
+   "sample": [
+    "Aerospace Engineer - Myworkdayjobs.com"
    ],
    "status": "new"
   }
  },
- "cursor": 15,
- "updated": "2026-12-13"
+ "cursor": 30,
+ "updated": "2026-12-16"
 }
