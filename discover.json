@@ -31,6 +31,28 @@
    ],
    "status": "new"
   },
+  "ashby:arsenals": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-20",
+   "id": "arsenals",
+   "inField": [
+    "Senior ML Engineer",
+    "Senior RF Engineer",
+    "Senior Electronics Engineer",
+    "Senior Mechanical Engineer",
+    "Senior GNC Engineer",
+    "Senior Software Engineer"
+   ],
+   "jobs": 11,
+   "link": "https://jobs.ashbyhq.com/arsenals/37127cfa-d078-4bfb-b133-a52fd5676f1c",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"GNC engineer\"",
+   "sample": [
+    "Senior GNC Engineer @ Arsenals - Jobs"
+   ],
+   "status": "new"
+  },
   "ashby:beyondreachlabs": {
    "ats": "ashby",
    "company": "Jobs",
@@ -50,6 +72,28 @@
    "query": "site:jobs.ashbyhq.com \"test engineer\"",
    "sample": [
     "Development Test Engineer @ Beyond Reach Labs - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:cambridge-aerospace": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-20",
+   "id": "cambridge-aerospace",
+   "inField": [
+    "Manufacturing Quality Engineer",
+    "Supplier Quality Engineer",
+    "Head of Systems Engineering",
+    "Research Engineer",
+    "Software Safety Engineer ",
+    "Flight Test Engineer"
+   ],
+   "jobs": 49,
+   "link": "https://jobs.ashbyhq.com/cambridge-aerospace/8e145416-bf7a-438a-b8f9-6aff94244ee6",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"GNC engineer\"",
+   "sample": [
+    "Senior GNC Engineer \u2013 Navigation @ Cambridge Aerospace - Jobs"
    ],
    "status": "new"
   },
@@ -103,6 +147,30 @@
    "query": "site:jobs.ashbyhq.com \"test engineer\"",
    "sample": [
     "Test Engineer @ Critical Loop - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:eightsleep": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-20",
+   "id": "eightsleep",
+   "inField": [
+    "Senior Embedded Software Engineer",
+    "Senior Thermal Engineer",
+    "Machine Learning Engineer (Foundation Models & Personalization)",
+    "Hardware System Test Engineer, Special Projects ",
+    "Growth Engineer (Milan)",
+    "Senior Backend Engineer (Milan)"
+   ],
+   "jobs": 31,
+   "lastSeen": "2026-12-20",
+   "link": "https://jobs.ashbyhq.com/eightsleep/1e79beda-c664-40aa-82ce-63632e03d5f2",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"mechanical engineer new grad\"",
+   "sample": [
+    "Mechanical Engineer (New Grad 2027) @ Eight Sleep - Jobs",
+    "Eight Sleep - Jobs"
    ],
    "status": "new"
   },
@@ -213,6 +281,28 @@
    ],
    "status": "new"
   },
+  "ashby:harmattan-ai": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-20",
+   "id": "harmattan-ai",
+   "inField": [
+    "Radar Algorithm Engineer \u2013 Data Fusion",
+    "Electrical Engineer",
+    "Mechanical Engineer",
+    "Systems Engineer",
+    "Electrical Engineer",
+    "GNC Engineer"
+   ],
+   "jobs": 201,
+   "link": "https://jobs.ashbyhq.com/harmattan-ai/3345ec60-8490-45ae-988d-0f999b0d333c",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"GNC engineer\"",
+   "sample": [
+    "GNC Engineer @ Harmattan AI - Jobs"
+   ],
+   "status": "new"
+  },
   "ashby:hex": {
    "ats": "ashby",
    "company": "Jobs",
@@ -310,6 +400,50 @@
    ],
    "status": "new"
   },
+  "ashby:pillarspace": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-20",
+   "id": "pillarspace",
+   "inField": [
+    "Founding Lead RF & EMC Engineer",
+    "Founding Lead Structures Engineer",
+    "Founding Lead GNC Engineer",
+    "Founding Lead Power Electronics Engineer",
+    "Founding Lead Supply Chain Engineer",
+    "Founding Lead IT Engineer"
+   ],
+   "jobs": 10,
+   "link": "https://jobs.ashbyhq.com/pillarspace/6c934747-48f9-4893-b47e-f486a9288c61",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"GNC engineer\"",
+   "sample": [
+    "Founding Lead GNC Engineer @ Pillar Space - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:poseidonaero": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-20",
+   "id": "poseidonaero",
+   "inField": [
+    "Senior Avionics Engineer",
+    "Senior GNC Engineer",
+    "Simulation, Test and Validation Engineer",
+    "Flight Test Engineer ",
+    "GNC Engineer ",
+    "Lead Mechanical Engineer, Airframe "
+   ],
+   "jobs": 22,
+   "link": "https://jobs.ashbyhq.com/poseidonaero/55756cf2-e838-436c-bbe8-8c393c9ebb13",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"GNC engineer\"",
+   "sample": [
+    "GNC Engineer @ Poseidon Aerospace - Jobs"
+   ],
+   "status": "new"
+  },
   "ashby:primer": {
    "ats": "ashby",
    "company": "Jobs",
@@ -324,6 +458,48 @@
    "query": "site:jobs.ashbyhq.com \"thermal engineer\"",
    "sample": [
     "Engineering Talent Pool @ Primer - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:sovera": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-20",
+   "id": "sovera",
+   "inField": [
+    "5G Integration Lead Software Engineer",
+    "Senior GNC Engineer ",
+    "RF Systems Engineer (Level II to Principal)",
+    "RF / Antenna Engineer",
+    "Modem / Signal Processing Engineer",
+    "Senior Structures Mechanical Engineer, Satellite Systems"
+   ],
+   "jobs": 11,
+   "link": "https://jobs.ashbyhq.com/sovera/98079d70-8d3c-41f0-8373-5d0bdc910b91",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"GNC engineer\"",
+   "sample": [
+    "Senior GNC Engineer @ Sovera Corporation - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:spaice-tech": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-20",
+   "id": "spaice-tech",
+   "inField": [
+    "Computer Vision Engineer",
+    "GNC Engineer",
+    "Forward Deployed Engineer",
+    "Embedded Systems Engineer"
+   ],
+   "jobs": 4,
+   "link": "https://jobs.ashbyhq.com/spaice-tech/0bb74bb4-2361-4af9-9aec-2c26ba881d1b",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"GNC engineer\"",
+   "sample": [
+    "GNC Engineer @ SPAICE - Jobs"
    ],
    "status": "new"
   },
@@ -485,6 +661,72 @@
    ],
    "status": "new"
   },
+  "greenhouse:cambridgemobiletelematics": {
+   "ats": "greenhouse",
+   "company": "CMT.AI",
+   "firstSeen": "2026-12-20",
+   "id": "cambridgemobiletelematics",
+   "inField": [
+    "Hardware Test Engineer",
+    "Principal Analytics Engineer",
+    "Principal Machine Learning Engineer",
+    "Principal Machine Learning Engineer, Foundation Models",
+    "Principal NPI Manufacturing Engineer",
+    "Principal Software Engineer I, Cloud"
+   ],
+   "jobs": 19,
+   "link": "https://boards.greenhouse.io/cambridgemobiletelematics/jobs/8463772",
+   "org": "CMT.AI",
+   "query": "site:boards.greenhouse.io \"test engineer\"",
+   "sample": [
+    "Hardware Test Engineer | Cambridge, MA"
+   ],
+   "status": "new"
+  },
+  "greenhouse:freenome": {
+   "ats": "greenhouse",
+   "company": "Freenome",
+   "firstSeen": "2026-12-20",
+   "id": "freenome",
+   "inField": [
+    "Senior Bioinformatics Research Engineer",
+    "Senior Manager, Software Engineering",
+    "Senior Software Engineer II",
+    "Senior Software Engineer II",
+    "Senior Software Engineer, Site Reliability",
+    "Senior Software Test Engineer I (Contractor)"
+   ],
+   "jobs": 29,
+   "link": "https://boards.greenhouse.io/freenome/jobs/8955354002",
+   "org": "Freenome",
+   "query": "site:boards.greenhouse.io \"test engineer\"",
+   "sample": [
+    "Senior Software Test Engineer I (Contractor) - Greenhouse"
+   ],
+   "status": "new"
+  },
+  "greenhouse:hunterdouglas": {
+   "ats": "greenhouse",
+   "company": "Hunter Douglas",
+   "firstSeen": "2026-12-20",
+   "id": "hunterdouglas",
+   "inField": [
+    "Associate Manufacturing Engineer",
+    "Automation & Controls Engineer I",
+    "Automation & Equipment Engineer II",
+    "Data Engineer",
+    "Embedded Hardware Engineer",
+    "Industrial Engineer"
+   ],
+   "jobs": 66,
+   "link": "https://boards.greenhouse.io/hunterdouglas/jobs/8221365003",
+   "org": "Hunter Douglas",
+   "query": "site:boards.greenhouse.io \"mechanical engineer new grad\"",
+   "sample": [
+    "Hunter Douglas Group Careers"
+   ],
+   "status": "new"
+  },
   "greenhouse:icarus": {
    "ats": "greenhouse",
    "company": "Icarus",
@@ -639,6 +881,28 @@
    ],
    "status": "new"
   },
+  "lever:arraylabs.io": {
+   "ats": "lever",
+   "company": "Lever",
+   "firstSeen": "2026-12-20",
+   "id": "arraylabs.io",
+   "inField": [
+    "Antenna Design Engineer",
+    "Board Design Engineer",
+    "EE Hardware Design Engineer",
+    "Electrical Design Engineer",
+    "Embedded Software Engineer",
+    "Embedded Software Test Engineer"
+   ],
+   "jobs": 29,
+   "link": "https://jobs.lever.co/arraylabs.io/91ecba6d-58b3-46ed-8ded-f54601f433b9",
+   "org": null,
+   "query": "site:jobs.lever.co \"test engineer\"",
+   "sample": [
+    "Array Labs - RF Test Engineer - Lever"
+   ],
+   "status": "new"
+  },
   "lever:aviyatech": {
    "ats": "lever",
    "company": "Lever",
@@ -685,6 +949,28 @@
    ],
    "status": "new"
   },
+  "lever:endpointclinical": {
+   "ats": "lever",
+   "company": "Lever",
+   "firstSeen": "2026-12-20",
+   "id": "endpointclinical",
+   "inField": [
+    "Automation Test Engineer - Senior",
+    "Front-End Engineer (Berribot Test)",
+    "Principal Software Engineer",
+    "Product Test Engineer",
+    "Product Test Engineer - Staff",
+    "Sr. Test Engineer"
+   ],
+   "jobs": 22,
+   "link": "https://jobs.lever.co/endpointclinical/7cfe0d10-e1be-4819-9e27-34e7532b495f",
+   "org": null,
+   "query": "site:jobs.lever.co \"test engineer\"",
+   "sample": [
+    "Test Engineer - Endpoint Clinical - Lever"
+   ],
+   "status": "new"
+  },
   "lever:fleetzero": {
    "ats": "lever",
    "company": "Lever",
@@ -726,6 +1012,46 @@
    ],
    "status": "new"
   },
+  "lever:mainspringenergy": {
+   "ats": "lever",
+   "company": "Lever",
+   "firstSeen": "2026-12-20",
+   "id": "mainspringenergy",
+   "inField": [
+    "Associate Sustaining Controls Engineer",
+    "Controls Engineer - Electrical Systems Control",
+    "Cost Engineer",
+    "Director of Mechanical Engineering",
+    "Director, Reliability Engineering",
+    "Electrical Engineer, Electronics Design"
+   ],
+   "jobs": 116,
+   "link": "https://jobs.lever.co/mainspringenergy/bf0521c6-2d3b-47a8-a9c4-0f79db22543b",
+   "org": null,
+   "query": "site:jobs.lever.co \"test engineer\"",
+   "sample": [
+    "Mainspring Energy - R&D Test Engineer - Lever"
+   ],
+   "status": "new"
+  },
+  "lever:optionmetrics": {
+   "ats": "lever",
+   "company": "Lever",
+   "firstSeen": "2026-12-20",
+   "id": "optionmetrics",
+   "inField": [
+    "Cloud Infrastructure & DevOps Engineer",
+    "Software Test Engineer"
+   ],
+   "jobs": 4,
+   "link": "https://jobs.lever.co/optionmetrics/ee1f0756-11ee-418e-86a3-c724d62dbf7c",
+   "org": null,
+   "query": "site:jobs.lever.co \"test engineer\"",
+   "sample": [
+    "Software Test Engineer - OptionMetrics - Lever"
+   ],
+   "status": "new"
+  },
   "lever:orbaerospace": {
    "ats": "lever",
    "company": "AeroMechanical/Composite Structures Engineer",
@@ -763,6 +1089,50 @@
    "query": "site:jobs.lever.co \"thermal engineer\"",
    "sample": [
     "Therma-Tron-X, Inc. - Mechanical Engineer - Lever"
+   ],
+   "status": "new"
+  },
+  "lever:upscale-ai": {
+   "ats": "lever",
+   "company": "Lever",
+   "firstSeen": "2026-12-20",
+   "id": "upscale-ai",
+   "inField": [
+    "Distinguished Engineer, SerDes Clocking",
+    "Principal Engineer -\u00a0SONiC Manageability & Telemetry",
+    "Principal Engineer \u2013 Design Verification",
+    "Principal Engineer \u2013 Physical Design",
+    "Principal Engineer_RTL Design",
+    "Principal Engineer_SDK, SAI & Platform Debugging"
+   ],
+   "jobs": 42,
+   "link": "https://jobs.lever.co/upscale-ai/3f12ccd0-a6ca-4bb2-983a-63ff8606fd99",
+   "org": null,
+   "query": "site:jobs.lever.co \"test engineer\"",
+   "sample": [
+    "Upscale, Inc. - Senior Test Engineer - Lever"
+   ],
+   "status": "new"
+  },
+  "lever:waabi": {
+   "ats": "lever",
+   "company": "Lever",
+   "firstSeen": "2026-12-20",
+   "id": "waabi",
+   "inField": [
+    "Hardware-in-the-Loop (HIL) Software/Firmware Engineer",
+    "Physical Infrastructure Engineer (On-premise)",
+    "Platform Systems Engineer; Motion Planning and Control",
+    "Platform Systems Engineer; Sensing and Perception, Maps and Localization",
+    "Research Engineer",
+    "Research Engineer, World Models"
+   ],
+   "jobs": 68,
+   "link": "https://jobs.lever.co/waabi/1fb790ab-2a32-4314-a1fd-907f7ce0e6e6",
+   "org": null,
+   "query": "site:jobs.lever.co \"test engineer\"",
+   "sample": [
+    "Test Engineer - Waabi - Lever"
    ],
    "status": "new"
   },
@@ -815,6 +1185,20 @@
    ],
    "status": "new"
   },
+  "rippling:astra": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-20",
+   "id": "astra",
+   "lastSeen": "2026-12-20",
+   "link": "https://ats.rippling.com/astra/jobs/064294a8-84dd-4e39-a184-b0d58fd5cde7",
+   "query": "site:ats.rippling.com \"mechanical engineer new grad\"",
+   "sample": [
+    "Mechanical Engineer - General Applications - Rippling",
+    "2026 Fall Interns - Rippling"
+   ],
+   "status": "new"
+  },
   "rippling:canada-rocket-company": {
    "ats": "rippling",
    "company": "Rippling",
@@ -827,6 +1211,18 @@
    ],
    "status": "new"
   },
+  "rippling:centil-jobs": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-20",
+   "id": "centil-jobs",
+   "link": "https://ats.rippling.com/centil-jobs/jobs/fdf63320-eed7-4ddd-aac6-9d3101bc9dbd",
+   "query": "site:ats.rippling.com \"test engineer\"",
+   "sample": [
+    "Software Test Engineer - Rippling"
+   ],
+   "status": "new"
+  },
   "rippling:configure": {
    "ats": "rippling",
    "company": "Rippling",
@@ -836,6 +1232,78 @@
    "query": "site:ats.rippling.com \"propulsion engineer\"",
    "sample": [
     "Configure - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:darkvision": {
+   "ats": "rippling",
+   "company": "DarkVision",
+   "firstSeen": "2026-12-20",
+   "id": "darkvision",
+   "link": "https://ats.rippling.com/darkvision",
+   "query": "site:ats.rippling.com \"mechanical engineer new grad\"",
+   "sample": [
+    "Job Openings | Careers, Culture & Life at DarkVision"
+   ],
+   "status": "new"
+  },
+  "rippling:dowds": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-20",
+   "id": "dowds",
+   "link": "https://ats.rippling.com/dowds/jobs/d626aad6-24e4-4e4f-ba9e-bae409553e18",
+   "query": "site:ats.rippling.com \"mechanical engineer new grad\"",
+   "sample": [
+    "Graduate Opportunities at Dowds 2027 - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:gotenna-inc": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-20",
+   "id": "gotenna-inc",
+   "link": "https://ats.rippling.com/gotenna-inc/jobs/fc9a647f-0c45-4110-89a7-e6b8629af697",
+   "query": "site:ats.rippling.com \"test engineer\"",
+   "sample": [
+    "Systems Integration Test Engineer - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:gradientcomfort": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-20",
+   "id": "gradientcomfort",
+   "link": "https://ats.rippling.com/gradientcomfort/jobs/2fa883fa-0f5e-4234-b495-4edbbc6f4c01",
+   "query": "site:ats.rippling.com \"test engineer\"",
+   "sample": [
+    "Reliability Test Engineer (Part-Time, Temp to Perm) - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:longshot": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-20",
+   "id": "longshot",
+   "link": "https://ats.rippling.com/longshot/jobs",
+   "query": "site:ats.rippling.com \"mechanical engineer new grad\"",
+   "sample": [
+    "Longshot - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:mytra": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-20",
+   "id": "mytra",
+   "link": "https://ats.rippling.com/mytra/jobs/1a6220bd-1c65-4fec-9f1e-5982b3c67a0f",
+   "query": "site:ats.rippling.com \"test engineer\"",
+   "sample": [
+    "Systems Test Engineer | Mytra - Rippling"
    ],
    "status": "new"
   },
@@ -863,6 +1331,20 @@
    ],
    "status": "new"
   },
+  "rippling:positron": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-20",
+   "id": "positron",
+   "lastSeen": "2026-12-20",
+   "link": "https://ats.rippling.com/positron/jobs/354e1719-4745-4650-822b-f34b27619799",
+   "query": "site:ats.rippling.com \"test engineer\"",
+   "sample": [
+    "Senior Test Engineer, System Validation & Test - Rippling",
+    "Careers - Positron AI"
+   ],
+   "status": "new"
+  },
   "rippling:prime-data-centers": {
    "ats": "rippling",
    "company": "Rippling",
@@ -872,6 +1354,18 @@
    "query": "site:ats.rippling.com \"structures engineer\"",
    "sample": [
     "Sr. Structural Engineer - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:pt-pt": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-20",
+   "id": "pt-PT",
+   "link": "https://ats.rippling.com/pt-PT/360insights/jobs/dc54708e-88b9-491d-9976-21c23871d8b5",
+   "query": "site:ats.rippling.com \"test engineer\"",
+   "sample": [
+    "Test Engineer - Rippling"
    ],
    "status": "new"
   },
@@ -896,6 +1390,30 @@
    "query": "site:ats.rippling.com \"structures engineer\"",
    "sample": [
     "Structural Engineer - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:singularity-defense": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-20",
+   "id": "singularity-defense",
+   "link": "https://ats.rippling.com/singularity-defense/jobs/4733bd9c-b762-4576-a3f1-884510656408",
+   "query": "site:ats.rippling.com \"test engineer\"",
+   "sample": [
+    "Senior Test Engineer - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:strategic-analytix-careers": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-20",
+   "id": "strategic-analytix-careers",
+   "link": "https://ats.rippling.com/strategic-analytix-careers/jobs/a9cbff6a-ba57-47be-8574-7d6bcc4746e7",
+   "query": "site:ats.rippling.com \"test engineer\"",
+   "sample": [
+    "Test Engineer (Skill Levels 1-3) - Rippling"
    ],
    "status": "new"
   },
@@ -949,10 +1467,64 @@
    "company": "SmartRecruiters Job Search",
    "firstSeen": "2026-12-16",
    "id": "ALTEN",
+   "lastSeen": "2026-12-20",
    "link": "https://jobs.smartrecruiters.com/ALTEN/744000162067549-aerospace-engineer-all-gender-",
    "query": "site:jobs.smartrecruiters.com \"aerospace engineer\"",
    "sample": [
-    "ALTEN Aerospace Engineer (all gender) - SmartRecruiters Job Search"
+    "ALTEN Aerospace Engineer (all gender) - SmartRecruiters Job Search",
+    "ALTEN Electrical Test Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:boschgroup": {
+   "ats": "smartrecruiters",
+   "company": "New Grad Opportunity",
+   "firstSeen": "2026-12-20",
+   "id": "BoschGroup",
+   "lastSeen": "2026-12-20",
+   "link": "https://jobs.smartrecruiters.com/BoschGroup/744000152918940-factory-automation-engineering-intern-new-grad-opportunity",
+   "query": "site:jobs.smartrecruiters.com \"mechanical engineer new grad\"",
+   "sample": [
+    "Factory Automation Engineering Intern - New Grad Opportunity",
+    "Bosch Group IN_Bosch Rexroth India_Field Service Engineer ..."
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:collabera2": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-20",
+   "id": "Collabera2",
+   "lastSeen": "2026-12-20",
+   "link": "https://jobs.smartrecruiters.com/Collabera2/82145178-test-engineer",
+   "query": "site:jobs.smartrecruiters.com \"test engineer\"",
+   "sample": [
+    "Collabera Test Engineer | SmartRecruiters",
+    "Collabera Validation and Verification Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:crb": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-20",
+   "id": "CRB",
+   "link": "https://jobs.smartrecruiters.com/CRB/744000152537490-process-engineer-i",
+   "query": "site:jobs.smartrecruiters.com \"mechanical engineer new grad\"",
+   "sample": [
+    "CRB Process Engineer I | SmartRecruiters"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:cricut": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-20",
+   "id": "Cricut",
+   "link": "https://jobs.smartrecruiters.com/Cricut/744000160738939-firmware-test-engineer",
+   "query": "site:jobs.smartrecruiters.com \"test engineer\"",
+   "sample": [
+    "Cricut Firmware Test Engineer | SmartRecruiters"
    ],
    "status": "new"
   },
@@ -968,6 +1540,18 @@
    ],
    "status": "new"
   },
+  "smartrecruiters:evaautomation": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-20",
+   "id": "EvaAutomation",
+   "link": "https://jobs.smartrecruiters.com/EvaAutomation/110880801-wireless-test-engineer",
+   "query": "site:jobs.smartrecruiters.com \"test engineer\"",
+   "sample": [
+    "Eva Automation Wireless Test Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
   "smartrecruiters:flexiblehrsolutionsllc": {
    "ats": "smartrecruiters",
    "company": null,
@@ -977,6 +1561,42 @@
    "query": "site:jobs.smartrecruiters.com \"aerospace engineer\"",
    "sample": [
     "Lead, Mechanical Engineer (Top Secret Clearance)"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:hubersuhnerag": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-20",
+   "id": "HuberSuhnerAG",
+   "link": "https://jobs.smartrecruiters.com/HuberSuhnerAG/744000164077381-software-test-engineer",
+   "query": "site:jobs.smartrecruiters.com \"test engineer\"",
+   "sample": [
+    "Huber + Suhner AG Software Test Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:intuitive": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-20",
+   "id": "Intuitive",
+   "link": "https://jobs.smartrecruiters.com/Intuitive/744000167468839-staff-test-engineer",
+   "query": "site:jobs.smartrecruiters.com \"test engineer\"",
+   "sample": [
+    "Intuitive Staff Test Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:kioxia": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-20",
+   "id": "Kioxia",
+   "link": "https://jobs.smartrecruiters.com/Kioxia/744000151102382-sr-system-test-engineer-2263",
+   "query": "site:jobs.smartrecruiters.com \"test engineer\"",
+   "sample": [
+    "Kioxia Sr System Test Engineer - 2263 | SmartRecruiters"
    ],
    "status": "new"
   },
@@ -1003,6 +1623,56 @@
    "query": "site:jobs.smartrecruiters.com \"structures engineer\"",
    "sample": [
     "Ryanair Group Holdings B1 Licensed Structural Engineer"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:sgs": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-20",
+   "id": "SGS",
+   "link": "https://jobs.smartrecruiters.com/SGS/744000164864309-reliability-test-engineer",
+   "query": "site:jobs.smartrecruiters.com \"test engineer\"",
+   "sample": [
+    "SGS Reliability Test Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:smithsgroup2": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-20",
+   "id": "SmithsGroup2",
+   "lastSeen": "2026-12-20",
+   "link": "https://jobs.smartrecruiters.com/SmithsGroup2/744000152068329-senior-software-test-engineer",
+   "query": "site:jobs.smartrecruiters.com \"test engineer\"",
+   "sample": [
+    "Smiths Group Senior Software Test Engineer | SmartRecruiters",
+    "Smiths Group Mechanical-Applications Engineer (Couplings)"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:systemwareps": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-20",
+   "id": "SystemwarePS",
+   "link": "https://jobs.smartrecruiters.com/SystemwarePS/88145436-performance-tester-test-engineer",
+   "query": "site:jobs.smartrecruiters.com \"test engineer\"",
+   "sample": [
+    "SystemwarePS Performance Tester / Test Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:veoliaenvironnementsa": {
+   "ats": "smartrecruiters",
+   "company": null,
+   "firstSeen": "2026-12-20",
+   "id": "VeoliaEnvironnementSA",
+   "link": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165855548-flow-program-representative",
+   "query": "site:jobs.smartrecruiters.com \"mechanical engineer new grad\"",
+   "sample": [
+    "Veolia Environnement SA FLOW Program Representative"
    ],
    "status": "new"
   },
@@ -1042,6 +1712,20 @@
    ],
    "status": "new"
   },
+  "workday:amat": {
+   "ats": "workday",
+   "company": "BS/MS Degree (Santa ...",
+   "firstSeen": "2026-12-20",
+   "id": "amat",
+   "lastSeen": "2026-12-20",
+   "link": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/Mechanical-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2627688",
+   "query": "site:myworkdayjobs.com \"mechanical engineer new grad\"",
+   "sample": [
+    "Mechanical Engineer New College Grad - BS/MS Degree (Santa ...",
+    "Mechanical Engineer New College Grad - Masters Degree (Santa ..."
+   ],
+   "status": "new"
+  },
   "workday:bah": {
    "ats": "workday",
    "company": "Myworkdayjobs.com",
@@ -1054,15 +1738,44 @@
    ],
    "status": "new"
   },
+  "workday:beautyhealth": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-20",
+   "id": "beautyhealth",
+   "link": "https://beautyhealth.wd12.myworkdayjobs.com/en-US/BeautyHealthCareer/job/R-D-Test-Engineer---Long-Beach--CA_JR101699",
+   "query": "site:myworkdayjobs.com \"test engineer\"",
+   "sample": [
+    "R&D Test Engineer - Long Beach, CA - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
+  "workday:guidehouse": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-20",
+   "id": "guidehouse",
+   "link": "https://guidehouse.wd1.myworkdayjobs.com/en-US/External/job/Test-Engineer_47023",
+   "query": "site:myworkdayjobs.com \"test engineer\"",
+   "sample": [
+    "Test Engineer - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
   "workday:imeg": {
    "ats": "workday",
    "company": "Myworkdayjobs.com",
    "firstSeen": "2026-12-16",
    "id": "imeg",
+   "lastSeen": "2026-12-20",
    "link": "https://imeg.wd1.myworkdayjobs.com/en-US/Imeg_Careers/job/Senior-Structural-Engineer---Norfolk--VA_R-17074/apply/autofillWithResume",
    "query": "site:myworkdayjobs.com \"structures engineer\"",
    "sample": [
-    "Create Account - Myworkdayjobs.com"
+    "Create Account - Myworkdayjobs.com",
+    "Mechanical Engineering New Grad - Myworkdayjobs.com",
+    "Mechanical Engineering New Grad | Ontario, CA",
+    "Mechanical Engineering New Grad | Las Vegas, NV",
+    "Mechanical Engineering New Grad | Cleveland, OH"
    ],
    "status": "new"
   },
@@ -1078,6 +1791,18 @@
    ],
    "status": "new"
   },
+  "workday:motorolasolutions": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-20",
+   "id": "motorolasolutions",
+   "link": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Mechanical-Engineer---Global-Product-Organization--Video_R69974",
+   "query": "site:myworkdayjobs.com \"mechanical engineer new grad\"",
+   "sample": [
+    "Mechanical Engineer (Fresh Graduate) - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
   "workday:nextracker": {
    "ats": "workday",
    "company": "Myworkdayjobs.com",
@@ -1087,6 +1812,42 @@
    "query": "site:myworkdayjobs.com \"structures engineer\"",
    "sample": [
     "Structural Engineer II - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
+  "workday:nvidia": {
+   "ats": "workday",
+   "company": null,
+   "firstSeen": "2026-12-20",
+   "id": "nvidia",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/System-Test-Engineer_JR2025680-1",
+   "query": "site:myworkdayjobs.com \"test engineer\"",
+   "sample": [
+    "System Test Engineer"
+   ],
+   "status": "new"
+  },
+  "workday:rockwellautomation": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-20",
+   "id": "rockwellautomation",
+   "link": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Software-Test-Engineer_R26-7608",
+   "query": "site:myworkdayjobs.com \"test engineer\"",
+   "sample": [
+    "Software Test Engineer - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
+  "workday:selinc": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-20",
+   "id": "selinc",
+   "link": "https://selinc.wd1.myworkdayjobs.com/en-US/SEL/job/Test-Engineer_2026-21677",
+   "query": "site:myworkdayjobs.com \"test engineer\"",
+   "sample": [
+    "Test Engineer - SEL Careers - Myworkdayjobs.com"
    ],
    "status": "new"
   },
@@ -1127,8 +1888,20 @@
     "Aerospace Engineer - Myworkdayjobs.com"
    ],
    "status": "new"
+  },
+  "workday:wycliffe": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-20",
+   "id": "wycliffe",
+   "link": "https://wycliffe.wd1.myworkdayjobs.com/en-US/SIL_Careers/job/Software-Test-Engineer_R11552-2",
+   "query": "site:myworkdayjobs.com \"test engineer\"",
+   "sample": [
+    "Software Test Engineer - Myworkdayjobs.com"
+   ],
+   "status": "new"
   }
  },
- "cursor": 30,
- "updated": "2026-12-16"
+ "cursor": 45,
+ "updated": "2026-12-20"
 }
