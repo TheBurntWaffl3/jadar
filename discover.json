@@ -1259,6 +1259,18 @@
    ],
    "status": "new"
   },
+  "rippling:etc": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-23",
+   "id": "etc",
+   "link": "https://ats.rippling.com/etc/jobs",
+   "query": "site:ats.rippling.com \"GNC engineer\"",
+   "sample": [
+    "etc. - Rippling"
+   ],
+   "status": "new"
+  },
   "rippling:gotenna-inc": {
    "ats": "rippling",
    "company": "Rippling",
@@ -1398,10 +1410,12 @@
    "company": "Rippling",
    "firstSeen": "2026-12-20",
    "id": "singularity-defense",
+   "lastSeen": "2026-12-23",
    "link": "https://ats.rippling.com/singularity-defense/jobs/4733bd9c-b762-4576-a3f1-884510656408",
    "query": "site:ats.rippling.com \"test engineer\"",
    "sample": [
-    "Senior Test Engineer - Rippling"
+    "Senior Test Engineer - Rippling",
+    "Systems Engineer - Rippling"
    ],
    "status": "new"
   },
@@ -1581,10 +1595,12 @@
    "company": "SmartRecruiters",
    "firstSeen": "2026-12-20",
    "id": "Intuitive",
+   "lastSeen": "2026-12-23",
    "link": "https://jobs.smartrecruiters.com/Intuitive/744000167468839-staff-test-engineer",
    "query": "site:jobs.smartrecruiters.com \"test engineer\"",
    "sample": [
-    "Intuitive Staff Test Engineer | SmartRecruiters"
+    "Intuitive Staff Test Engineer | SmartRecruiters",
+    "Intuitive Staff FPGA Engineer (Future Forward) | SmartRecruiters"
    ],
    "status": "new"
   },
@@ -1597,6 +1613,18 @@
    "query": "site:jobs.smartrecruiters.com \"test engineer\"",
    "sample": [
     "Kioxia Sr System Test Engineer - 2263 | SmartRecruiters"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:mindlance2": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-23",
+   "id": "Mindlance2",
+   "link": "https://jobs.smartrecruiters.com/Mindlance2/96220611-network-security-engineer",
+   "query": "site:jobs.smartrecruiters.com \"GNC engineer\"",
+   "sample": [
+    "Mindlance Network Security Engineer | SmartRecruiters"
    ],
    "status": "new"
   },
@@ -1726,6 +1754,18 @@
    ],
    "status": "new"
   },
+  "workday:awepeople": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-23",
+   "id": "awepeople",
+   "link": "https://awepeople.wd3.myworkdayjobs.com/Grad_Careers/job/Graduate--Nuclear-Services_R32521-1/apply?source=tjvacancy",
+   "query": "site:myworkdayjobs.com \"nuclear engineer\"",
+   "sample": [
+    "Graduate- Nuclear Services - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
   "workday:bah": {
    "ats": "workday",
    "company": "Myworkdayjobs.com",
@@ -1779,6 +1819,19 @@
    ],
    "status": "new"
   },
+  "workday:ksb": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-23",
+   "id": "ksb",
+   "lastSeen": "2026-12-23",
+   "link": "https://ksb.wd3.myworkdayjobs.com/en-US/KSB_ExternalCareerSite/job/Design-Engineer---Nuclear-Engineering_JR_31630/apply/autofillWithResume",
+   "query": "site:myworkdayjobs.com \"nuclear engineer\"",
+   "sample": [
+    "Design Engineer - Nuclear Engineering - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
   "workday:merceruniversity": {
    "ats": "workday",
    "company": "Myworkdayjobs.com",
@@ -1815,6 +1868,23 @@
    ],
    "status": "new"
   },
+  "workday:ngc": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-23",
+   "id": "ngc",
+   "lastSeen": "2026-12-23",
+   "link": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/Staff-Engineering-Design_R10262863/apply",
+   "query": "site:myworkdayjobs.com \"GNC engineer\"",
+   "sample": [
+    "Staff Engineering Design - Myworkdayjobs.com",
+    "Engineer or Principal Engineer - Myworkdayjobs.com",
+    "Engineer Manufacturing/Principal ... - Myworkdayjobs.com",
+    "Staff Engineer Tool - Myworkdayjobs.com",
+    "Manufacturing Engineer or Principal ... - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
   "workday:nvidia": {
    "ats": "workday",
    "company": null,
@@ -1824,6 +1894,18 @@
    "query": "site:myworkdayjobs.com \"test engineer\"",
    "sample": [
     "System Test Engineer"
+   ],
+   "status": "new"
+  },
+  "workday:parsons": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-23",
+   "id": "parsons",
+   "link": "https://parsons.wd5.myworkdayjobs.com/Search/job/US---WA-Richland/Nuclear-Process-Engineer_R187037/apply",
+   "query": "site:myworkdayjobs.com \"nuclear engineer\"",
+   "sample": [
+    "Nuclear Process Engineer - Myworkdayjobs.com"
    ],
    "status": "new"
   },
@@ -1851,17 +1933,30 @@
    ],
    "status": "new"
   },
+  "workday:shields": {
+   "ats": "workday",
+   "company": null,
+   "firstSeen": "2026-12-23",
+   "id": "shields",
+   "link": "https://shields.wd501.myworkdayjobs.com/en-US/Careers/job/Nuclear-Technologist---per-diem-_R-100949",
+   "query": "site:myworkdayjobs.com \"nuclear engineer\"",
+   "sample": [
+    "https://shields.wd501.myworkdayjobs.com/en-US/Care..."
+   ],
+   "status": "new"
+  },
   "workday:slihrms": {
    "ats": "workday",
    "company": "Myworkdayjobs.com",
    "firstSeen": "2026-12-13",
    "id": "slihrms",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-23",
    "link": "https://slihrms.wd3.myworkdayjobs.com/en-US/Careers/job/Structural-Engineering-Analyst_R-158656",
    "query": "site:jobs.ashbyhq.com \"structures engineer\"",
    "sample": [
     "Apply on company site - Myworkdayjobs.com",
-    "Structural Engineer - Myworkdayjobs.com"
+    "Structural Engineer - Myworkdayjobs.com",
+    "Project Engineering Manager - Nuclear - Myworkdayjobs.com"
    ],
    "status": "new"
   },
@@ -1902,6 +1997,6 @@
    "status": "new"
   }
  },
- "cursor": 45,
- "updated": "2026-12-20"
+ "cursor": 60,
+ "updated": "2026-12-23"
 }
