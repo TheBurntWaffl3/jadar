@@ -14,6 +14,52 @@
    ],
    "status": "new"
   },
+  "ashby:allen-control-systems": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-27",
+   "id": "allen-control-systems",
+   "inField": [
+    "Electrical Engineer-All Levels ",
+    "Mission Operations Engineer",
+    "Digital Power Electronics Firmware Engineer",
+    "Systems Safety Engineer - All Levels",
+    "Electrical Engineer, Wire Harness & Electrical Integration",
+    "Motor Drive Firmware Engineer-All Levels"
+   ],
+   "jobs": 15,
+   "link": "https://jobs.ashbyhq.com/allen-control-systems/9945f76d-6d03-45f0-b431-fc69d31f5476",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"systems engineer early career 2027\"",
+   "sample": [
+    "Systems Engineering Intern, 2027 @ Allen Control Systems - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:american-turbines": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-27",
+   "id": "american-turbines",
+   "inField": [
+    "Turbomachinery Aerodynamics Engineer",
+    "Mechanical Engineer",
+    "Junior Mechanical Engineer",
+    "Lead Test Engineer",
+    "Turbomachinery Design & Systems Engineer",
+    "Power Electronics Engineer"
+   ],
+   "jobs": 12,
+   "lastSeen": "2026-12-27",
+   "link": "https://jobs.ashbyhq.com/american-turbines/a8130953-ad99-4007-961e-06642f421c9b",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"aerodynamics engineer\"",
+   "sample": [
+    "Turbomachinery Aerodynamics Engineer @ American Turbines - Jobs",
+    "American Turbines - Jobs"
+   ],
+   "status": "new"
+  },
   "ashby:arch": {
    "ats": "ashby",
    "company": null,
@@ -150,6 +196,20 @@
    ],
    "status": "new"
   },
+  "ashby:dominion": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "firstSeen": "2026-12-27",
+   "id": "Dominion",
+   "jobs": null,
+   "link": "https://jobs.ashbyhq.com/Dominion%20Dynamics/247df67d-7a87-42f6-93bc-04a88ec123ed",
+   "query": "site:jobs.ashbyhq.com \"aerodynamics engineer\"",
+   "sample": [
+    "Aerodynamics Engineer @ Dominion Dynamics - Jobs"
+   ],
+   "status": "new"
+  },
   "ashby:eightsleep": {
    "ats": "ashby",
    "company": "Jobs",
@@ -223,6 +283,28 @@
    "query": "site:jobs.ashbyhq.com \"structures engineer\"",
    "sample": [
     "Figure - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:first-resonance": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-27",
+   "id": "first-resonance",
+   "inField": [
+    "Forward Deployed Software Engineer (San Francisco)",
+    "Senior AI Engineer",
+    "Senior Software Engineer",
+    "Forward Deployed Software Engineer (Seattle)",
+    "Forward Deployed Engineer (D.C. / East Coast)",
+    "Forward Deployed Software Engineer (New England Area)"
+   ],
+   "jobs": 19,
+   "link": "https://jobs.ashbyhq.com/first-resonance/465193ff-26d7-41d1-8202-2b4ecb22ad0a",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"systems engineer early career 2027\"",
+   "sample": [
+    "Forward Deployed Engineering Intern (Summer 2027) - Jobs"
    ],
    "status": "new"
   },
@@ -378,6 +460,28 @@
    ],
    "status": "new"
   },
+  "ashby:notion": {
+   "ats": "ashby",
+   "company": "Notion",
+   "firstSeen": "2026-12-27",
+   "id": "notion",
+   "inField": [
+    "Software Engineer, Developer Platform",
+    "Forward Deployed Engineer, GTM, AMER",
+    "Forward Deployed Engineer",
+    "Software Engineer, Collections Experience",
+    "Enterprise Technical Support Engineer",
+    "Software Engineer, Early Career (AI)"
+   ],
+   "jobs": 174,
+   "link": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"systems engineer early career 2027\"",
+   "sample": [
+    "Software Engineering Intern, Full Stack (Summer 2027) @ Notion"
+   ],
+   "status": "new"
+  },
   "ashby:optivolt-labs": {
    "ats": "ashby",
    "company": "Jobs",
@@ -458,6 +562,69 @@
    "query": "site:jobs.ashbyhq.com \"thermal engineer\"",
    "sample": [
     "Engineering Talent Pool @ Primer - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:regent": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-27",
+   "id": "REGENT",
+   "inField": [
+    "Senior Staff Certification Engineer - Aviation Systems",
+    "Senior Structures Engineer",
+    "Director, Hardware Engineering",
+    "Senior Electrical Engineer",
+    "Electromechanical Technician",
+    "Senior Manufacturing Engineer"
+   ],
+   "jobs": 85,
+   "lastSeen": "2026-12-27",
+   "link": "https://jobs.ashbyhq.com/REGENT/32a1e224-6030-4cd6-943c-297f4181202e",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"aerodynamics engineer\"",
+   "sample": [
+    "Aerodynamics Engineer @ REGENT - Jobs",
+    "REGENT Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:scout-ai": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-27",
+   "id": "scout-ai",
+   "inField": [
+    "Forward Deployed Engineer",
+    "Robotics Software Engineer",
+    "Mission Operator - Flight Test Engineer",
+    "Software Engineer, Agent Harnessing",
+    "Senior AI Engineer ",
+    "Staff Software Engineer, Agent Harnessing"
+   ],
+   "jobs": 42,
+   "lastSeen": "2026-12-27",
+   "link": "https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"systems engineer early career 2027\"",
+   "sample": [
+    "Software Engineer, Core Systems (New Grad, 2027) @ Scout AI - Jobs",
+    "Embedded Software Engineer Intern (Summer 2027) @ Scout AI",
+    "Software Engineer, Agent Harnessing (New Grad, 2027) @ Scout AI"
+   ],
+   "status": "new"
+  },
+  "ashby:skyband": {
+   "ats": "ashby",
+   "company": "Skyband Systems",
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "firstSeen": "2026-12-27",
+   "id": "Skyband",
+   "jobs": null,
+   "link": "https://jobs.ashbyhq.com/Skyband%20Systems/74d42f88-5265-4879-9c6d-61f532e89b20",
+   "query": "site:jobs.ashbyhq.com \"systems engineer early career 2027\"",
+   "sample": [
+    "Summer 2027 Internship: Electrical Engineering @ Skyband Systems"
    ],
    "status": "new"
   },
@@ -560,6 +727,28 @@
    ],
    "status": "new"
   },
+  "ashby:vaeridion": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-27",
+   "id": "vaeridion",
+   "inField": [
+    "Working Student Battery Testing (all genders)",
+    "Intern Propulsion System Engineering (all genders)",
+    "Senior Embedded DevOps & Engineering Platform Engineer - Aviation (all genders)",
+    "Senior Mechanical Systems Engineer (all genders)",
+    "Senior Structures Design Engineer (all genders)",
+    "Senior Structures Materials & Processes Engineer (all genders)"
+   ],
+   "jobs": 50,
+   "link": "https://jobs.ashbyhq.com/vaeridion/c6f0ddbc-3a28-4616-9d6f-29f5d859b437",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"aerodynamics engineer\"",
+   "sample": [
+    "Aerodynamics Engineer (all genders) @ V\u00c6RIDION - Jobs"
+   ],
+   "status": "new"
+  },
   "ashby:vectoral": {
    "ats": "ashby",
    "company": "Jobs",
@@ -572,6 +761,34 @@
    "query": "site:jobs.ashbyhq.com \"structures engineer\"",
    "sample": [
     "Vectoral - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:whatnot": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "firstSeen": "2026-12-27",
+   "id": "whatnot",
+   "jobs": null,
+   "link": "https://jobs.ashbyhq.com/whatnot/928ffdca-b316-40ce-b82b-94b570919bcd",
+   "query": "site:jobs.ashbyhq.com \"systems engineer early career 2027\"",
+   "sample": [
+    "Software Engineer Intern (Summer 2027) @ Whatnot - Jobs"
+   ],
+   "status": "new"
+  },
+  "greenhouse:abnormalsecurity": {
+   "ats": "greenhouse",
+   "company": "Abnormal AI",
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "firstSeen": "2026-12-27",
+   "id": "abnormalsecurity",
+   "jobs": null,
+   "link": "https://boards.greenhouse.io/abnormalsecurity/jobs/8036053003",
+   "query": "site:boards.greenhouse.io \"systems engineer early career 2027\"",
+   "sample": [
+    "Open Roles - Abnormal AI"
    ],
    "status": "new"
   },
@@ -683,6 +900,86 @@
    ],
    "status": "new"
   },
+  "greenhouse:cityoffortworth": {
+   "ats": "greenhouse",
+   "company": "The City of Fort Worth",
+   "firstSeen": "2026-12-27",
+   "id": "cityoffortworth",
+   "inField": [
+    "Professional Engineer",
+    "Professional Engineer",
+    "Professional Engineer",
+    "Professional Engineer - Stormwater Floodplain Management",
+    "Professional Engineer - Water Section",
+    "Sr. IT Solutions Manager - Infrastructure"
+   ],
+   "jobs": 44,
+   "link": "https://boards.greenhouse.io/cityoffortworth/jobs/5139073003?gh_jid=5139073003",
+   "org": "The City of Fort Worth",
+   "query": "site:boards.greenhouse.io \"systems engineer early career 2027\"",
+   "sample": [
+    "Job Board - the City of Fort Worth"
+   ],
+   "status": "new"
+  },
+  "greenhouse:coinbase": {
+   "ats": "greenhouse",
+   "company": "Coinbase",
+   "firstSeen": "2026-12-27",
+   "id": "coinbase",
+   "inField": [
+    "Cyber Defense & Response Engineer",
+    "Embedded Engineer [Office of the CTO]",
+    "Engineering Manager, TRUST & Travel Rule ",
+    "Forward Deployed Engineer, Finance [Office of the CTO]",
+    "Forward Deployed Engineer Intern (HR Technology)",
+    "IT Support Engineer"
+   ],
+   "jobs": 214,
+   "link": "https://boards.greenhouse.io/coinbase/jobs/8175510?utm_source=Polychain+Capital+job+board&utm_medium=getro.com&gh_src=Polychain+Capital+job+board",
+   "org": "Coinbase",
+   "query": "site:boards.greenhouse.io \"systems engineer early career 2027\"",
+   "sample": [
+    "Forward Deployed Engineer Intern (HR Technology) - Coinbase"
+   ],
+   "status": "new"
+  },
+  "greenhouse:cribl": {
+   "ats": "greenhouse",
+   "company": "Cribl",
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "firstSeen": "2026-12-27",
+   "id": "cribl",
+   "jobs": null,
+   "link": "https://boards.greenhouse.io/cribl/jobs/6223132004",
+   "query": "site:boards.greenhouse.io \"systems engineer early career 2027\"",
+   "sample": [
+    "Careers Homepage | Cribl"
+   ],
+   "status": "new"
+  },
+  "greenhouse:figureai": {
+   "ats": "greenhouse",
+   "company": "Figure",
+   "firstSeen": "2026-12-27",
+   "id": "figureai",
+   "inField": [
+    "AI Electrical Engineer",
+    "Deployment Engineer, Commercial Sites",
+    "Deployment Engineer (Data Collection)",
+    "Electrical Engineer, Torso",
+    "Embedded Software Engineering Intern [Summer 2027]",
+    "Firmware Engineer"
+   ],
+   "jobs": 116,
+   "link": "https://job-boards.greenhouse.io/figureai/jobs/4736285006",
+   "org": "Figure",
+   "query": "site:job-boards.greenhouse.io \"systems engineer early career 2027\"",
+   "sample": [
+    "Systems Integration Engineer Intern [Winter 2027] - Greenhouse"
+   ],
+   "status": "new"
+  },
   "greenhouse:freenome": {
    "ats": "greenhouse",
    "company": "Freenome",
@@ -719,6 +1016,7 @@
     "Industrial Engineer"
    ],
    "jobs": 66,
+   "lastSeen": "2026-12-27",
    "link": "https://boards.greenhouse.io/hunterdouglas/jobs/8221365003",
    "org": "Hunter Douglas",
    "query": "site:boards.greenhouse.io \"mechanical engineer new grad\"",
@@ -795,6 +1093,28 @@
    ],
    "status": "new"
   },
+  "greenhouse:orioninnovation": {
+   "ats": "greenhouse",
+   "company": "Orion Innovation",
+   "firstSeen": "2026-12-27",
+   "id": "orioninnovation",
+   "inField": [
+    "206107 - Support Engineer",
+    "206599 - Senior Data Engineer",
+    "206741 - Senior AI Ops Engineer",
+    "Aplications Support Engineer - Hibrido (CDMX)",
+    " Application Support Engineer",
+    "Data Engineer"
+   ],
+   "jobs": 89,
+   "link": "https://boards.greenhouse.io/orioninnovation/jobs/4735349006",
+   "org": "Orion Innovation",
+   "query": "site:boards.greenhouse.io \"systems engineer early career 2027\"",
+   "sample": [
+    "Careers at Orion Innovation: Explore Open Jobs & Roles"
+   ],
+   "status": "new"
+  },
   "greenhouse:oura": {
    "ats": "greenhouse",
    "company": "\u014cURA",
@@ -817,6 +1137,96 @@
    ],
    "status": "new"
   },
+  "greenhouse:peakenergy": {
+   "ats": "greenhouse",
+   "company": "Peak Energy",
+   "firstSeen": "2026-12-27",
+   "id": "peakenergy",
+   "inField": [
+    "Automation Engineer",
+    "Cell Test Engineer Intern (Spring 2027 - Jan/Feb 2027 start)",
+    "DevOps Engineer",
+    "Electrical Design Engineer Intern (Spring 2027)",
+    "Facilities Engineering Lead",
+    "Head of Cell Engineering"
+   ],
+   "jobs": 31,
+   "link": "https://boards.greenhouse.io/peakenergy/jobs/5272578007",
+   "org": "Peak Energy",
+   "query": "site:boards.greenhouse.io \"systems engineer early career 2027\"",
+   "sample": [
+    "Open Positions | Peak Energy"
+   ],
+   "status": "new"
+  },
+  "greenhouse:redwoodmaterials": {
+   "ats": "greenhouse",
+   "company": "Redwood Materials",
+   "firstSeen": "2026-12-27",
+   "id": "redwoodmaterials",
+   "inField": [
+    "Chemical Design Engineer, Recycling",
+    "Chemical Engineer",
+    "Controls Engineer",
+    "Embedded Software Engineer \u2013 Power Electronics, Energy Storage ",
+    "Infrastructure Software Engineer, Energy Storage",
+    "Power Electronics Controls Engineer, Energy Storage"
+   ],
+   "jobs": 80,
+   "link": "https://boards.greenhouse.io/redwoodmaterials/jobs/5978342004",
+   "org": "Redwood Materials",
+   "query": "site:boards.greenhouse.io \"systems engineer early career 2027\"",
+   "sample": [
+    "Join Us - Redwood Materials"
+   ],
+   "status": "new"
+  },
+  "greenhouse:robinhood": {
+   "ats": "greenhouse",
+   "company": "Robinhood",
+   "firstSeen": "2026-12-27",
+   "id": "robinhood",
+   "inField": [
+    "Analytics Engineer, Finance & Strategy",
+    "Analytics Engineer, Platforms Data Science",
+    "Android Engineer, Crypto Core Trading",
+    "Android Engineer II, Government Products",
+    "Android Engineer II, Money Experience",
+    "Android Engineer II, Social"
+   ],
+   "jobs": 217,
+   "link": "https://boards.greenhouse.io/robinhood/jobs/8197614?gh_jid=8197614",
+   "org": "Robinhood",
+   "query": "site:boards.greenhouse.io \"systems engineer early career 2027\"",
+   "sample": [
+    "Robinhood Careers - Transform the Future of Finance"
+   ],
+   "status": "new"
+  },
+  "greenhouse:roblox": {
+   "ats": "greenhouse",
+   "company": "Roblox",
+   "firstSeen": "2026-12-27",
+   "id": "roblox",
+   "inField": [
+    "[2027] Engine Software Engineer, Early Career",
+    "[2027] Frontend Software Engineer, Early Career",
+    "[2027] Machine Learning Engineer, Early Career",
+    "[2027] Security Software Engineer, Early Career",
+    "[2027] Senior Machine Learning Engineer - PhD Early Career",
+    "[2027] Software Engineer, Early Career"
+   ],
+   "jobs": 254,
+   "lastSeen": "2026-12-27",
+   "link": "https://job-boards.greenhouse.io/roblox/jobs/8072244",
+   "org": "Roblox",
+   "query": "site:job-boards.greenhouse.io \"systems engineer early career 2027\"",
+   "sample": [
+    "[2027] Software Engineer, Early Career | Roblox",
+    "[2027] Machine Learning Engineer, Early Career | Roblox"
+   ],
+   "status": "new"
+  },
   "greenhouse:shift5": {
    "ats": "greenhouse",
    "company": "Shift5",
@@ -832,6 +1242,24 @@
    "query": "site:job-boards.greenhouse.io \"test engineer\"",
    "sample": [
     "Job Application for Test Engineer at Shift5 - Greenhouse"
+   ],
+   "status": "new"
+  },
+  "greenhouse:sirenopt": {
+   "ats": "greenhouse",
+   "company": "SirenOpt",
+   "firstSeen": "2026-12-27",
+   "id": "sirenopt",
+   "inField": [
+    "Senior Machine Learning Engineer",
+    "Software Engineer (Early Career) \u2013 C++ & Systems"
+   ],
+   "jobs": 3,
+   "link": "http://job-boards.greenhouse.io/sirenopt/jobs/4452002009",
+   "org": "SirenOpt",
+   "query": "site:job-boards.greenhouse.io \"systems engineer early career 2027\"",
+   "sample": [
+    "Software Engineer (Early Career) \u2013 C++ & Systems - Greenhouse"
    ],
    "status": "new"
   },
@@ -990,6 +1418,31 @@
    ],
    "status": "new"
   },
+  "lever:furientis": {
+   "ats": "lever",
+   "company": "Lever",
+   "firstSeen": "2026-12-27",
+   "id": "furientis",
+   "inField": [
+    "Aerodynamics Engineer",
+    "Avionics & Electrical Systems Engineer",
+    "Chief Engineer",
+    "Development Engineer, Solid Rocket Motors",
+    "Electrical Engineer, Circuit Design and Power Electronics",
+    "Electrical Engineer, Mixed-Signal & Sensor Interfaces"
+   ],
+   "jobs": 33,
+   "lastSeen": "2026-12-27",
+   "link": "https://jobs.lever.co/furientis/c6007808-7b06-4fd8-ba57-a76a1cb3f76e",
+   "org": null,
+   "query": "site:jobs.lever.co \"aerodynamics engineer\"",
+   "sample": [
+    "Furientis - Aerodynamics Engineer - Lever",
+    "Aerodynamics Engineer - Furientis - Lever",
+    "Furientis - Lever"
+   ],
+   "status": "new"
+  },
   "lever:hypersonica-prod": {
    "ats": "lever",
    "company": "Lever",
@@ -1004,11 +1457,16 @@
     "Autopilot and Guidance Design Engineer"
    ],
    "jobs": 81,
+   "lastSeen": "2026-12-27",
    "link": "https://jobs.lever.co/hypersonica-prod/18ff6b45-fa4d-47ac-9b0e-d77c61d43238",
    "org": null,
    "query": "site:jobs.lever.co \"aerospace engineer\"",
    "sample": [
-    "Hypersonica - Launch Operations Lead - Lever"
+    "Hypersonica - Launch Operations Lead - Lever",
+    "Principal Aerodynamics Engineer - Hypersonica - Lever",
+    "Hypersonica - Aerodynamics Engineer - Lever",
+    "Lead Aerodynamics Engineer - Hypersonica - Lever",
+    "Hypersonica - Lever"
    ],
    "status": "new"
   },
@@ -1070,6 +1528,26 @@
    ],
    "status": "new"
   },
+  "lever:sep": {
+   "ats": "lever",
+   "company": "Lever",
+   "firstSeen": "2026-12-27",
+   "id": "sep",
+   "inField": [
+    "Data Engineer (in person)",
+    "Experienced Software Engineer (in person)",
+    "Lead Software Engineer (in person)",
+    "Senior Data Engineer (in person)"
+   ],
+   "jobs": 5,
+   "link": "https://jobs.lever.co/sep/f7ad9ffb-03dc-4fb2-9a92-e5f04a85ba08/apply",
+   "org": null,
+   "query": "site:jobs.lever.co \"systems engineer early career 2027\"",
+   "sample": [
+    "SEP - Software Engineer (2027 start dates, in person) - Lever"
+   ],
+   "status": "new"
+  },
   "lever:ttxinc": {
    "ats": "lever",
    "company": "Lever",
@@ -1114,6 +1592,28 @@
    ],
    "status": "new"
   },
+  "lever:veeva": {
+   "ats": "lever",
+   "company": "Lever",
+   "firstSeen": "2026-12-27",
+   "id": "veeva",
+   "inField": [
+    "Analytics Engineer - OpenData EMEA (Remote)",
+    "Analytics Engineer - OpenData EMEA (Remote)",
+    "Analytics Engineer - OpenData EMEA (Remote)",
+    "Associate Quality Engineer",
+    "Associate Quality Engineer",
+    "Associate Quality Engineer"
+   ],
+   "jobs": 869,
+   "link": "https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2",
+   "org": null,
+   "query": "site:jobs.lever.co \"systems engineer early career 2027\"",
+   "sample": [
+    "Veeva Systems - Intern Software Engineer (Summer 2027) - Lever"
+   ],
+   "status": "new"
+  },
   "lever:waabi": {
    "ats": "lever",
    "company": "Lever",
@@ -1150,14 +1650,15 @@
     "Chassis Controls Engineer, Brakes & Steering"
    ],
    "jobs": 266,
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-27",
    "link": "https://jobs.lever.co/zoox/7980e9a3-99f3-4988-ae6d-355c9199d8fb",
    "org": null,
    "query": "site:jobs.lever.co \"structures engineer\"",
    "sample": [
     "Zoox - Body Structures Engineer - Lever",
     "Zoox - Senior Body Structures Engineer - Lever",
-    "Zoox - Lever"
+    "Zoox - Lever",
+    "Zoox - Software Engineer Intern, Software Systems [Summer 2027]"
    ],
    "status": "new"
   },
@@ -1199,6 +1700,33 @@
    ],
    "status": "new"
   },
+  "rippling:atmoszero-careers": {
+   "ats": "rippling",
+   "company": null,
+   "firstSeen": "2026-12-27",
+   "id": "atmoszero-careers",
+   "lastSeen": "2026-12-27",
+   "link": "https://ats.rippling.com/atmoszero-careers/jobs/9cbd93c5-477c-4b3d-a596-834c38450a48",
+   "query": "site:ats.rippling.com \"aerodynamics engineer\"",
+   "sample": [
+    "Turbomachinery Aerodynamics Engineer",
+    "Application: Turbomachinery Aerodynamics Engineer - Recruiting",
+    "Careers at AtmosZero - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:bolt-graphics": {
+   "ats": "rippling",
+   "company": "Recruiting",
+   "firstSeen": "2026-12-27",
+   "id": "bolt-graphics",
+   "link": "https://ats.rippling.com/bolt-graphics/jobs/56a2a322-3a90-4c81-9716-be5715f04a06/apply?step=application",
+   "query": "site:ats.rippling.com \"naval architect\"",
+   "sample": [
+    "Application: Principal Master Data Architect & PLM Owner - Recruiting"
+   ],
+   "status": "new"
+  },
   "rippling:canada-rocket-company": {
    "ats": "rippling",
    "company": "Rippling",
@@ -1220,6 +1748,30 @@
    "query": "site:ats.rippling.com \"test engineer\"",
    "sample": [
     "Software Test Engineer - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:clearsultingcareers": {
+   "ats": "rippling",
+   "company": "Recruiting",
+   "firstSeen": "2026-12-27",
+   "id": "clearsultingcareers",
+   "link": "https://ats.rippling.com/clearsultingcareers/jobs/f2ac0b8f-0dcf-421a-92c5-f54605d0cbc2/apply?utm_source=Jobgether&utm_content=undefined&utm_campaign=search&utm_medium=website",
+   "query": "site:ats.rippling.com \"naval architect\"",
+   "sample": [
+    "Application: Pigment Solution Architect - Recruiting"
+   ],
+   "status": "new"
+  },
+  "rippling:complycareers": {
+   "ats": "rippling",
+   "company": "Recruiting",
+   "firstSeen": "2026-12-27",
+   "id": "complycareers",
+   "link": "https://ats.rippling.com/complycareers/jobs/81ef76e1-fec1-4660-8c3e-2db52b4d8d48/apply",
+   "query": "site:ats.rippling.com \"naval architect\"",
+   "sample": [
+    "Application: Data Platform Architect - Recruiting"
    ],
    "status": "new"
   },
@@ -1247,6 +1799,18 @@
    ],
    "status": "new"
   },
+  "rippling:de-de": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-27",
+   "id": "de-DE",
+   "link": "https://ats.rippling.com/de-DE/incat-crowther-au/jobs/d416499e-ffd9-4431-bf13-d30e8720f633",
+   "query": "site:ats.rippling.com \"naval architect\"",
+   "sample": [
+    "Expressions of Interest | Incat Crowther - Rippling"
+   ],
+   "status": "new"
+  },
   "rippling:dowds": {
    "ats": "rippling",
    "company": "Rippling",
@@ -1271,6 +1835,18 @@
    ],
    "status": "new"
   },
+  "rippling:gff-careers": {
+   "ats": "rippling",
+   "company": "Recruiting",
+   "firstSeen": "2026-12-27",
+   "id": "gff-careers",
+   "link": "https://ats.rippling.com/gff-careers/jobs/cd40fdbb-0be0-491b-9535-c35f5b51f33a/apply?step=application",
+   "query": "site:ats.rippling.com \"naval architect\"",
+   "sample": [
+    "Application: Project Architect- K-12 & Higher Ed Studio - Recruiting"
+   ],
+   "status": "new"
+  },
   "rippling:gotenna-inc": {
    "ats": "rippling",
    "company": "Rippling",
@@ -1292,6 +1868,44 @@
    "query": "site:ats.rippling.com \"test engineer\"",
    "sample": [
     "Reliability Test Engineer (Part-Time, Temp to Perm) - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:incat-crowther-au": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-27",
+   "id": "incat-crowther-au",
+   "lastSeen": "2026-12-27",
+   "link": "https://ats.rippling.com/incat-crowther-au/jobs/7cb3b1a5-4eaf-45d4-96ac-62706c7764de",
+   "query": "site:ats.rippling.com \"naval architect\"",
+   "sample": [
+    "2027 Intern Intake | Incat Crowther - Rippling",
+    "Incat Crowther - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:integer": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-27",
+   "id": "integer",
+   "link": "https://ats.rippling.com/integer/jobs/4a4ed65c-f698-4b43-bf65-f08f30d67a60",
+   "query": "site:ats.rippling.com \"naval architect\"",
+   "sample": [
+    "Engineering Manager- Systems Engineering - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:kevel-careers": {
+   "ats": "rippling",
+   "company": "Recruiting",
+   "firstSeen": "2026-12-27",
+   "id": "kevel-careers",
+   "link": "https://ats.rippling.com/kevel-careers/jobs/f92abd21-c797-4311-b9af-78ca1b5ec8dd/apply?step=application",
+   "query": "site:ats.rippling.com \"naval architect\"",
+   "sample": [
+    "Application: Senior Post-Sale Solutions Architect - Recruiting"
    ],
    "status": "new"
   },
@@ -1447,6 +2061,18 @@
    ],
    "status": "new"
   },
+  "rippling:venncareers": {
+   "ats": "rippling",
+   "company": "Recruiting",
+   "firstSeen": "2026-12-27",
+   "id": "venncareers",
+   "link": "https://ats.rippling.com/venncareers/jobs/75be435e-8331-4fc8-bae5-f1b1ac061c2b/apply",
+   "query": "site:ats.rippling.com \"naval architect\"",
+   "sample": [
+    "Application: Solutions Architect - Recruiting"
+   ],
+   "status": "new"
+  },
   "rippling:waymaker-resource-group": {
    "ats": "rippling",
    "company": "Rippling",
@@ -1501,6 +2127,18 @@
    "sample": [
     "Factory Automation Engineering Intern - New Grad Opportunity",
     "Bosch Group IN_Bosch Rexroth India_Field Service Engineer ..."
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:boskalis": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-27",
+   "id": "Boskalis",
+   "link": "https://jobs.smartrecruiters.com/Boskalis/744000161055644-senior-naval-architect-",
+   "query": "site:jobs.smartrecruiters.com \"naval architect\"",
+   "sample": [
+    "Boskalis Senior Naval Architect | SmartRecruiters"
    ],
    "status": "new"
   },
@@ -1616,6 +2254,34 @@
    ],
    "status": "new"
   },
+  "smartrecruiters:maglevaeroinc": {
+   "ats": "smartrecruiters",
+   "company": null,
+   "firstSeen": "2026-12-27",
+   "id": "MaglevAeroInc",
+   "lastSeen": "2026-12-27",
+   "link": "https://jobs.smartrecruiters.com/MaglevAeroInc/744000149352914-principal-aeroacoustics-aerodynamics-engineer",
+   "query": "site:jobs.smartrecruiters.com \"aerodynamics engineer\"",
+   "sample": [
+    "Maglev Aero Inc. Principal Aeroacoustics & Aerodynamics Engineer",
+    "Easy apply - Principal Aeroacoustics & Aerodynamics Engineer"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:mclarenracingltd1": {
+   "ats": "smartrecruiters",
+   "company": "Contract",
+   "firstSeen": "2026-12-27",
+   "id": "McLarenRacingLtd1",
+   "lastSeen": "2026-12-27",
+   "link": "https://jobs.smartrecruiters.com/McLarenRacingLtd1/744000166787829-lead-cfd-aerodynamics-engineer-contract",
+   "query": "site:jobs.smartrecruiters.com \"aerodynamics engineer\"",
+   "sample": [
+    "McLaren Racing Ltd Lead CFD & Aerodynamics Engineer - Contract",
+    "McLaren Racing Ltd Quality Inspector Metallics - Contract (2027 Build)"
+   ],
+   "status": "new"
+  },
   "smartrecruiters:mindlance2": {
    "ats": "smartrecruiters",
    "company": "SmartRecruiters",
@@ -1625,6 +2291,34 @@
    "query": "site:jobs.smartrecruiters.com \"GNC engineer\"",
    "sample": [
     "Mindlance Network Security Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:navantiauk": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-27",
+   "id": "NAVANTIAUK",
+   "lastSeen": "2026-12-27",
+   "link": "https://jobs.smartrecruiters.com/NAVANTIAUK/744000167460461-graduate-naval-architect",
+   "query": "site:jobs.smartrecruiters.com \"naval architect\"",
+   "sample": [
+    "NAVANTIA UK Graduate Naval Architect | SmartRecruiters",
+    "NAVANTIA UK Principal or Senior Naval Architect | SmartRecruiters",
+    "Easy apply - Principal or Senior Naval Architect - NAVANTIA UK",
+    "NAVANTIA UK Graduate Marine Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:oneclick-ui": {
+   "ats": "smartrecruiters",
+   "company": "NAVANTIA UK",
+   "firstSeen": "2026-12-27",
+   "id": "oneclick-ui",
+   "link": "https://jobs.smartrecruiters.com/oneclick-ui/company/NAVANTIAUK/publication/0a7e7068-5222-41c6-be94-fbda1f2172e5?dcr_ci=NAVANTIAUK",
+   "query": "site:jobs.smartrecruiters.com \"naval architect\"",
+   "sample": [
+    "Principal or Senior Naval Architect - NAVANTIA UK"
    ],
    "status": "new"
   },
@@ -1680,6 +2374,18 @@
    ],
    "status": "new"
   },
+  "smartrecruiters:systemcanadatechnologies": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-27",
+   "id": "systemCanadaTechnologies",
+   "link": "https://jobs.smartrecruiters.com/systemCanadaTechnologies/72176757--cfd-engineer",
+   "query": "site:jobs.smartrecruiters.com \"aerodynamics engineer\"",
+   "sample": [
+    "system canada technologies CFD Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
   "smartrecruiters:systemwareps": {
    "ats": "smartrecruiters",
    "company": "SmartRecruiters",
@@ -1721,10 +2427,15 @@
    "company": "Myworkdayjobs.com",
    "firstSeen": "2026-12-16",
    "id": "ag",
+   "lastSeen": "2026-12-27",
    "link": "https://ag.wd3.myworkdayjobs.com/airbus/job/Wunstorf/Aerospace-Engineer-Military-Aviation--d-f-m-_JR10396164-1/apply",
    "query": "site:myworkdayjobs.com \"aerospace engineer\"",
    "sample": [
-    "Aerospace Engineer Military Aviation (d/f/m) - Myworkdayjobs.com"
+    "Aerospace Engineer Military Aviation (d/f/m) - Myworkdayjobs.com",
+    "Engineer - Aerodynamics - Myworkdayjobs.com",
+    "Aerodynamics Engineer \u2013 International Mobility Opportunity (Getafe ...",
+    "Senior Aerodynamics Engineer - Myworkdayjobs.com",
+    "Junior Aerodynamics Engineer - Myworkdayjobs.com"
    ],
    "status": "new"
   },
@@ -1790,6 +2501,32 @@
    ],
    "status": "new"
   },
+  "workday:damen": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-27",
+   "id": "damen",
+   "lastSeen": "2026-12-27",
+   "link": "https://damen.wd3.myworkdayjobs.com/nl-NL/Damen_Careers/job/Naval-Architect_JR0019489",
+   "query": "site:myworkdayjobs.com \"naval architect\"",
+   "sample": [
+    "Naval Architect - Myworkdayjobs.com",
+    "Naval Architect \u2013 Marine Engineer - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
+  "workday:demegroup": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-27",
+   "id": "demegroup",
+   "link": "https://demegroup.wd3.myworkdayjobs.com/en-US/careers_external/job/Senior-Naval-Architect_R0006071",
+   "query": "site:myworkdayjobs.com \"naval architect\"",
+   "sample": [
+    "Senior Naval Architect - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
   "workday:guidehouse": {
    "ats": "workday",
    "company": "Myworkdayjobs.com",
@@ -1799,6 +2536,18 @@
    "query": "site:myworkdayjobs.com \"test engineer\"",
    "sample": [
     "Test Engineer - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
+  "workday:icf": {
+   "ats": "workday",
+   "company": null,
+   "firstSeen": "2026-12-27",
+   "id": "icf",
+   "link": "https://icf.wd5.myworkdayjobs.com/en-US/ICFExternal_Career_Site/job/Systems-Engineer_R2602905",
+   "query": "site:myworkdayjobs.com \"systems engineer early career 2027\"",
+   "sample": [
+    "Untitled"
    ],
    "status": "new"
   },
@@ -1856,6 +2605,31 @@
    ],
    "status": "new"
   },
+  "workday:nascar": {
+   "ats": "workday",
+   "company": null,
+   "firstSeen": "2026-12-27",
+   "id": "nascar",
+   "lastSeen": "2026-12-27",
+   "link": "https://nascar.wd1.myworkdayjobs.com/en-US/NASCAR/job/Computational-Fluid-Dynamics---Aerodynamics-Engineer_JR14383",
+   "query": "site:myworkdayjobs.com \"aerodynamics engineer\"",
+   "sample": [
+    "Computational Fluid Dynamics / Aerodynamics Engineer"
+   ],
+   "status": "new"
+  },
+  "workday:nclh": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-27",
+   "id": "nclh",
+   "link": "https://nclh.wd108.myworkdayjobs.com/en-US/NCL_Shoreside_Careers/job/Newbuild-Naval-Architect-Mgr_JR02261",
+   "query": "site:myworkdayjobs.com \"naval architect\"",
+   "sample": [
+    "Newbuild Naval Architect Mgr - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
   "workday:nextracker": {
    "ats": "workday",
    "company": "Myworkdayjobs.com",
@@ -1897,6 +2671,18 @@
    ],
    "status": "new"
   },
+  "workday:oshkoshcorporation": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-27",
+   "id": "oshkoshcorporation",
+   "link": "https://oshkoshcorporation.wd5.myworkdayjobs.com/en-US/Oshkosh/job/Aerodynamics-Engineer---Senior-Level_R43490",
+   "query": "site:myworkdayjobs.com \"aerodynamics engineer\"",
+   "sample": [
+    "Aerodynamics Engineer - Senior Level - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
   "workday:parsons": {
    "ats": "workday",
    "company": "Myworkdayjobs.com",
@@ -1909,6 +2695,18 @@
    ],
    "status": "new"
   },
+  "workday:quickbase": {
+   "ats": "workday",
+   "company": "Myworkdayjobs.com",
+   "firstSeen": "2026-12-27",
+   "id": "quickbase",
+   "link": "https://quickbase.wd504.myworkdayjobs.com/en-US/External/job/Sr-Systems-Engineer_R26_00196",
+   "query": "site:myworkdayjobs.com \"systems engineer early career 2027\"",
+   "sample": [
+    "Sr Systems Engineer - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
   "workday:rockwellautomation": {
    "ats": "workday",
    "company": "Myworkdayjobs.com",
@@ -1918,6 +2716,20 @@
    "query": "site:myworkdayjobs.com \"test engineer\"",
    "sample": [
     "Software Test Engineer - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
+  "workday:rollsroyce": {
+   "ats": "workday",
+   "company": "Rolls-Royce",
+   "firstSeen": "2026-12-27",
+   "id": "rollsroyce",
+   "lastSeen": "2026-12-27",
+   "link": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/DestinationNuclear/job/Installation-Aerodynamics-Engineer_JR6163008",
+   "query": "site:myworkdayjobs.com \"aerodynamics engineer\"",
+   "sample": [
+    "Installation Aerodynamics Engineer - Rolls-Royce",
+    "Installation Aerodynamics Engineer - Myworkdayjobs.com"
    ],
    "status": "new"
   },
@@ -1984,6 +2796,22 @@
    ],
    "status": "new"
   },
+  "workday:workday": {
+   "ats": "workday",
+   "company": "Core Platform Integration",
+   "firstSeen": "2026-12-27",
+   "id": "workday",
+   "lastSeen": "2026-12-27",
+   "link": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Sr-Software-Development-Engineer---Core-Platform-Integration_JR-0108019",
+   "query": "site:myworkdayjobs.com \"systems engineer early career 2027\"",
+   "sample": [
+    "Sr Software Development Engineer - Core Platform Integration",
+    "Careers at Workday - Search for Jobs - Myworkdayjobs.com",
+    "Untitled",
+    "Careers at Workday - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
   "workday:wycliffe": {
    "ats": "workday",
    "company": "Myworkdayjobs.com",
@@ -1997,6 +2825,6 @@
    "status": "new"
   }
  },
- "cursor": 60,
- "updated": "2026-12-23"
+ "cursor": 75,
+ "updated": "2026-12-27"
 }
