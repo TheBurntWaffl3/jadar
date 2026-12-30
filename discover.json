@@ -99,6 +99,24 @@
    ],
    "status": "new"
   },
+  "ashby:atomic": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-30",
+   "id": "atomic",
+   "inField": [
+    "Founding Engineer",
+    "VP of Engineering"
+   ],
+   "jobs": 4,
+   "link": "https://jobs.ashbyhq.com/atomic/d0821cab-0812-4a92-8bcd-79e2b5e0502b",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"propulsion engineer\"",
+   "sample": [
+    "Founding Engineer @ Atomic - Jobs"
+   ],
+   "status": "new"
+  },
   "ashby:beyondreachlabs": {
    "ats": "ashby",
    "company": "Jobs",
@@ -172,6 +190,29 @@
    "query": "site:jobs.ashbyhq.com \"thermal engineer\"",
    "sample": [
     "Complement - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:concurrence": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-30",
+   "id": "concurrence",
+   "inField": [
+    "Senior Software Engineer - Backend/Infra [NYC or SF]",
+    "Senior Software Engineer - Full Stack [NYC or SF]",
+    "Sales Engineer [NYC]",
+    "Staff Software Engineer - Full Stack [NYC or SF]",
+    "Staff Software Engineer - Backend/Infra [NYC or SF]",
+    "Head of Engineering [NYC or SF]"
+   ],
+   "jobs": 12,
+   "lastSeen": "2026-12-30",
+   "link": "https://jobs.ashbyhq.com/concurrence/694da08e-1a7e-4ffb-9187-f73ee8e31734",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"propulsion engineer\"",
+   "sample": [
+    "Head of Engineering [NYC or SF] @ Concurrence - Jobs"
    ],
    "status": "new"
   },
@@ -253,6 +294,28 @@
    "query": "site:jobs.ashbyhq.com \"test engineer\"",
    "sample": [
     "Manufacturing Test Engineer @ Etched - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:factory": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-30",
+   "id": "factory",
+   "inField": [
+    "Infrastructure Engineer",
+    "Software Engineer, AI",
+    "Software Engineer, Fullstack",
+    "Solutions Engineer, Enterprise, West",
+    "Research Engineer",
+    "Software Engineer, Security"
+   ],
+   "jobs": 83,
+   "link": "https://jobs.ashbyhq.com/factory/?utm_source=theconsensus.dev&utm_medium=referral",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"propulsion engineer\"",
+   "sample": [
+    "Factory - Jobs"
    ],
    "status": "new"
   },
@@ -416,11 +479,30 @@
     "Founding Engineer"
    ],
    "jobs": 6,
+   "lastSeen": "2026-12-30",
    "link": "https://jobs.ashbyhq.com/icon",
    "org": null,
    "query": "site:jobs.ashbyhq.com \"propulsion engineer\"",
    "sample": [
     "Icon - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:intelligence": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-30",
+   "id": "intelligence",
+   "inField": [
+    "Member of Technical Staff, Product Engineering",
+    "Member of Technical Staff, ML Engineer"
+   ],
+   "jobs": 5,
+   "link": "https://jobs.ashbyhq.com/intelligence",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"thermal engineer\"",
+   "sample": [
+    "Intelligence - Jobs"
    ],
    "status": "new"
   },
@@ -457,6 +539,23 @@
    "query": "site:jobs.ashbyhq.com \"structures engineer\"",
    "sample": [
     "Meadowport - Jobs"
+   ],
+   "status": "new"
+  },
+  "ashby:metal": {
+   "ats": "ashby",
+   "company": "Jobs",
+   "firstSeen": "2026-12-30",
+   "id": "metal",
+   "inField": [
+    "Forward Deployed Engineer - Strategic Account"
+   ],
+   "jobs": 1,
+   "link": "https://jobs.ashbyhq.com/metal",
+   "org": null,
+   "query": "site:jobs.ashbyhq.com \"thermal engineer\"",
+   "sample": [
+    "Metal - Jobs"
    ],
    "status": "new"
   },
@@ -1377,6 +1476,29 @@
    ],
    "status": "new"
   },
+  "lever:electrifiedthermalsolutions": {
+   "ats": "lever",
+   "company": "Lever",
+   "firstSeen": "2026-12-30",
+   "id": "ElectrifiedThermalSolutions",
+   "inField": [
+    "Electrical Engineer",
+    "Manager, Engineering Analyses",
+    "Manufacturing Engineering Intern",
+    "Senior Electrical Systems Engineer",
+    "Structural Design Engineer"
+   ],
+   "jobs": 8,
+   "lastSeen": "2026-12-30",
+   "link": "https://jobs.lever.co/ElectrifiedThermalSolutions?commitment=Internship",
+   "org": null,
+   "query": "site:jobs.lever.co \"thermal engineer\"",
+   "sample": [
+    "Electrified Thermal - Lever",
+    "Electrified Thermal - Structural Design Engineer - Lever"
+   ],
+   "status": "new"
+  },
   "lever:endpointclinical": {
    "ats": "lever",
    "company": "Lever",
@@ -1828,10 +1950,23 @@
    "company": "Rippling",
    "firstSeen": "2026-12-23",
    "id": "etc",
+   "lastSeen": "2026-12-30",
    "link": "https://ats.rippling.com/etc/jobs",
    "query": "site:ats.rippling.com \"GNC engineer\"",
    "sample": [
     "etc. - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:evidation": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-30",
+   "id": "evidation",
+   "link": "https://ats.rippling.com/evidation/jobs",
+   "query": "site:ats.rippling.com \"systems engineer early career 2027\"",
+   "sample": [
+    "Current Openings at Evidation - Rippling"
    ],
    "status": "new"
   },
@@ -1988,10 +2123,12 @@
    "company": "Rippling",
    "firstSeen": "2026-12-20",
    "id": "pt-PT",
+   "lastSeen": "2026-12-30",
    "link": "https://ats.rippling.com/pt-PT/360insights/jobs/dc54708e-88b9-491d-9976-21c23871d8b5",
    "query": "site:ats.rippling.com \"test engineer\"",
    "sample": [
-    "Test Engineer - Rippling"
+    "Test Engineer - Rippling",
+    "Engineering Intern (Fall/Winter 2026) - Rippling"
    ],
    "status": "new"
   },
@@ -2016,6 +2153,18 @@
    "query": "site:ats.rippling.com \"structures engineer\"",
    "sample": [
     "Structural Engineer - Rippling"
+   ],
+   "status": "new"
+  },
+  "rippling:seasoncareers": {
+   "ats": "rippling",
+   "company": "Rippling",
+   "firstSeen": "2026-12-30",
+   "id": "seasoncareers",
+   "link": "https://ats.rippling.com/seasoncareers/jobs",
+   "query": "site:ats.rippling.com \"systems engineer early career 2027\"",
+   "sample": [
+    "Season - Open Opportunities - Rippling"
    ],
    "status": "new"
   },
@@ -2156,6 +2305,18 @@
    ],
    "status": "new"
   },
+  "smartrecruiters:computerfutures3": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-30",
+   "id": "ComputerFutures3",
+   "link": "https://jobs.smartrecruiters.com/ComputerFutures3/91621190-network-system-engineer",
+   "query": "site:jobs.smartrecruiters.com \"systems engineer early career 2027\"",
+   "sample": [
+    "Computer Futures Network/System Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
   "smartrecruiters:crb": {
    "ats": "smartrecruiters",
    "company": "SmartRecruiters",
@@ -2177,6 +2338,18 @@
    "query": "site:jobs.smartrecruiters.com \"test engineer\"",
    "sample": [
     "Cricut Firmware Test Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:dev2": {
+   "ats": "smartrecruiters",
+   "company": null,
+   "firstSeen": "2026-12-30",
+   "id": "Dev2",
+   "link": "https://jobs.smartrecruiters.com/Dev2/743999950673927-senior-software-engineer-back-end-go-aws-java-",
+   "query": "site:jobs.smartrecruiters.com \"systems engineer early career 2027\"",
+   "sample": [
+    "Dev Senior Software Engineer, Back End (Go, AWS, Java)"
    ],
    "status": "new"
   },
@@ -2225,6 +2398,18 @@
    "query": "site:jobs.smartrecruiters.com \"test engineer\"",
    "sample": [
     "Huber + Suhner AG Software Test Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:intellykinc": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters Jobs",
+   "firstSeen": "2026-12-30",
+   "id": "IntellykINC",
+   "link": "https://jobs.smartrecruiters.com/IntellykINC/743999663361746-firmware-design-engineer",
+   "query": "site:jobs.smartrecruiters.com \"systems engineer early career 2027\"",
+   "sample": [
+    "Intellyk INC Firmware Design Engineer - SmartRecruiters Jobs"
    ],
    "status": "new"
   },
@@ -2322,6 +2507,18 @@
    ],
    "status": "new"
   },
+  "smartrecruiters:ra2": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-30",
+   "id": "RA2",
+   "link": "https://jobs.smartrecruiters.com/RA2/91502346-security-engineer",
+   "query": "site:jobs.smartrecruiters.com \"systems engineer early career 2027\"",
+   "sample": [
+    "RA Security Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
   "smartrecruiters:ramboll3": {
    "ats": "smartrecruiters",
    "company": "SmartRecruiters",
@@ -2348,6 +2545,42 @@
    ],
    "status": "new"
   },
+  "smartrecruiters:samsung1": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters Jobs",
+   "firstSeen": "2026-12-30",
+   "id": "Samsung1",
+   "link": "https://jobs.smartrecruiters.com/Samsung1/82038530-infrastructure-engineer",
+   "query": "site:jobs.smartrecruiters.com \"systems engineer early career 2027\"",
+   "sample": [
+    "Samsung Systems DevOps Engineer - SmartRecruiters Jobs"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:satechnologiesinc4": {
+   "ats": "smartrecruiters",
+   "company": "SA Technologies Inc.",
+   "firstSeen": "2026-12-30",
+   "id": "SATechnologiesInc4",
+   "link": "https://jobs.smartrecruiters.com/SATechnologiesInc4/84551894-cyber-security-engineer?oga=true",
+   "query": "site:jobs.smartrecruiters.com \"systems engineer early career 2027\"",
+   "sample": [
+    "Easy apply - Cyber Security Engineer - SA Technologies Inc."
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:seekthermalinc": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-30",
+   "id": "SeekThermalInc",
+   "link": "https://jobs.smartrecruiters.com/SeekThermalInc/744000166320939-manufacturing-software-engineer",
+   "query": "site:jobs.smartrecruiters.com \"thermal engineer\"",
+   "sample": [
+    "Seek Thermal, Inc Manufacturing Software Engineer | SmartRecruiters"
+   ],
+   "status": "new"
+  },
   "smartrecruiters:sgs": {
    "ats": "smartrecruiters",
    "company": "SmartRecruiters",
@@ -2371,6 +2604,18 @@
    "sample": [
     "Smiths Group Senior Software Test Engineer | SmartRecruiters",
     "Smiths Group Mechanical-Applications Engineer (Couplings)"
+   ],
+   "status": "new"
+  },
+  "smartrecruiters:sosi1": {
+   "ats": "smartrecruiters",
+   "company": "SmartRecruiters",
+   "firstSeen": "2026-12-30",
+   "id": "SOSi1",
+   "link": "https://jobs.smartrecruiters.com/SOSi1/3743990013867416-data-lake-engineer",
+   "query": "site:jobs.smartrecruiters.com \"systems engineer early career 2027\"",
+   "sample": [
+    "SOSi Data Lake Engineer | SmartRecruiters"
    ],
    "status": "new"
   },
@@ -2482,10 +2727,12 @@
    "company": "Myworkdayjobs.com",
    "firstSeen": "2026-12-16",
    "id": "bah",
+   "lastSeen": "2026-12-30",
    "link": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Aerospace-Engineer_R0252116",
    "query": "site:myworkdayjobs.com \"aerospace engineer\"",
    "sample": [
-    "Aerospace Engineer - Myworkdayjobs.com"
+    "Aerospace Engineer - Myworkdayjobs.com",
+    "Mechanical Engineer - Myworkdayjobs.com"
    ],
    "status": "new"
   },
@@ -2524,6 +2771,18 @@
    "query": "site:myworkdayjobs.com \"naval architect\"",
    "sample": [
     "Senior Naval Architect - Myworkdayjobs.com"
+   ],
+   "status": "new"
+  },
+  "workday:eng": {
+   "ats": "workday",
+   "company": null,
+   "firstSeen": "2026-12-30",
+   "id": "eng",
+   "link": "https://eng.wd3.myworkdayjobs.com/en-US/externalcareers/job/united-states/mechanical-engineer_jr105073/apply/applyManually",
+   "query": "site:myworkdayjobs.com \"propulsion engineer\"",
+   "sample": [
+    "https://eng.wd3.myworkdayjobs.com/en-US/externalca..."
    ],
    "status": "new"
   },
@@ -2647,7 +2906,7 @@
    "company": "Myworkdayjobs.com",
    "firstSeen": "2026-12-23",
    "id": "ngc",
-   "lastSeen": "2026-12-23",
+   "lastSeen": "2026-12-30",
    "link": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/Staff-Engineering-Design_R10262863/apply",
    "query": "site:myworkdayjobs.com \"GNC engineer\"",
    "sample": [
@@ -2825,6 +3084,6 @@
    "status": "new"
   }
  },
- "cursor": 75,
- "updated": "2026-12-27"
+ "cursor": 13,
+ "updated": "2026-12-30"
 }
